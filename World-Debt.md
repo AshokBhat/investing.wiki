@@ -3,3 +3,5 @@
 
 ## Central bank balance sheet
 ![Central bank balance sheet](https://www.claconnect.com/-/media/cla-image-repository/general/illustrations_and_objects/cumulative-central-bank-balance-sheets.jpg)
+
+![US corporate debt as % of GDP](https://wolfstreet.com/wp-content/uploads/2019/06/Global-Corp-debt-gdp-2018-q1-24-USA.png)
