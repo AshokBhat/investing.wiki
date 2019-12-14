@@ -5,3 +5,5 @@
 ![US corporate debt as % of GDP](https://wolfstreet.com/wp-content/uploads/2019/06/Global-Corp-debt-gdp-2018-q1-24-USA.png)
 
 ![Negative yielding debt](https://fm-static.cnbc.com/awsmedia/chart/2019/8/20/neg%20yields.1566321963703.png)
+
+![Emerging debt](https://www.zerohedge.com/s3/files/inline-images/IIF%20debt%20emerging%20markets.jpg)
