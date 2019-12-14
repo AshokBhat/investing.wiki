@@ -1,0 +1,1 @@
+![Cost of higher education](https://zh-prod-1cc738ca-7d3b-4a72-b792-20bd8d8fa069.storage.googleapis.com/s3fs-public/styles/inline_image_desktop/public/inline-images/ch%203_0.png)
