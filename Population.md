@@ -1,3 +1,5 @@
+## Urbanization
+![Urbanization of the world](https://upload.wikimedia.org/wikipedia/commons/7/73/2015_World_Urbanization_Map.png)
 ## Fertility rates across the world
 ![Fertility rates](https://upload.wikimedia.org/wikipedia/commons/7/78/Fertility_rate_world_map_2.png)
 
