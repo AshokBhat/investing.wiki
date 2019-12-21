@@ -1,5 +1,8 @@
 ## Urbanization
 ![Urbanization of the world](https://upload.wikimedia.org/wikipedia/commons/7/73/2015_World_Urbanization_Map.png)
+
+## Urban areas with at least million inhabitants in 2006
+![Urban areas with at least million inhabitants in 2006](https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/2006megacities.svg/1600px-2006megacities.svg.png)
 ## Fertility rates across the world
 ![Fertility rates](https://upload.wikimedia.org/wikipedia/commons/7/78/Fertility_rate_world_map_2.png)
 
