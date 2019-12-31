@@ -14,4 +14,5 @@
 * Contribution has 80C benefit.
 ### Contributions
 * Up to Rs 1.5 lakh per annum
+* Minimum deposit must be made every financial year to keep the account active.
 ## See also
