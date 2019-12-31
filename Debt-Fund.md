@@ -1,4 +1,10 @@
 ## About
+* Invests in fixed-interest generating securities like corporate bonds, government securities, treasury bills, commercial paper, and other money market instruments
+
+## Types
+* Ultra Short-Term Debt Funds
+* Short-Term debt fund
+* Liquid funds
 
 ## Taxation
 |Type|Holding period|Rate|
