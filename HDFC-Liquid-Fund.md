@@ -7,3 +7,7 @@
 * MoneyControl - 3-star
 * ValueResearch - 2-star
 
+## Return
+* 2019 - 1 year - 6.53%
+* 2017-19 - 3 year - 6.76%
+
