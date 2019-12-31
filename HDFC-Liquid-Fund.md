@@ -1,9 +1,9 @@
 ## About
-* Fund size : 4291.28 Cr
-* Expense Ratio : 0.36%
+* Fund size : 86256.84 Cr
+* Expense Ratio : 0.2%
 * Benchmark: CRISIL 10 Year Gilt Index
 
 ## Rating
-* MoneyControl - 1-star
+* MoneyControl - 3-star
 * ValueResearch - 2-star
 
