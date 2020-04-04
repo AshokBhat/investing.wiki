@@ -8,6 +8,7 @@ Welcome to the investing wiki!
 ## Investing
 * [[Stocks]] | [[Bonds]] | [[Gold]] | [[Mutual funds]]
 * [[IPO]]
+* [[Market Cap]] | [[PE ratio]] 
 
 ## Indices
 * [[BSE Sensex]] | [[Nifty]]
