@@ -9,9 +9,8 @@ Welcome to the investing wiki!
 * [[Federal Reserve]] | [[BoE]] | [[RBI]]
 
 ## Topics
-* [[Fundamental analysis]]
-* [[Value Investing]]
-* [[Technical analysis]] 
+* [[Fundamental analysis]] | [[Technical analysis]] 
+* [[Value Investing]] 
 
 ## Famous investors
 * [[Warren Buffett]]
