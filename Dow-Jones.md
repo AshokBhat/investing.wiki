@@ -10,4 +10,4 @@
 * Exchanges: [[New York Stock Exchange|NYSE]]
 
 ## See also  
-* [[Dow Jones]] | [[NASDAQ composite]] | [[S&P 500 Index]]
+* [[Dow Jones]] | [[NASDAQ composite]] | [[S&P 500 Index|S-n-P 500 Index]]
