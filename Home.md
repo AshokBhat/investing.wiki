@@ -5,6 +5,11 @@ Welcome to the investing wiki!
 * [[Inflation]] | [[Deflation]]
 * [[GDP]]
 
+## Indices
+* [[BSE Sensex]] | [[Nifty]]
+* [[NASDAQ]] | [[Dow Jones]] 
+* [[FTSE]]
+
 ## Central banks
 * [[Federal Reserve]] | [[BoE]] | [[RBI]]
 
