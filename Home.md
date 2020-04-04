@@ -7,6 +7,7 @@ Welcome to the investing wiki!
 
 ## Investing
 * [[Stocks]] | [[Bonds]] | [[Gold]] | [[Mutual funds]]
+* [[IPO]]
 
 ## Indices
 * [[BSE Sensex]] | [[Nifty]]
