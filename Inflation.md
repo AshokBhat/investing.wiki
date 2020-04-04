@@ -1,3 +1,4 @@
 ## About
-## See also
-* [[Cost Inflation Index]]
+* 
+## See also  
+* 
