@@ -9,5 +9,5 @@
 * Weighting method - Free-float capitalization-weighted
 
 ## See also
-* [[Dow Jones]] | [[NASDAQ composite]] | [[S&P 500]]
+* [[Dow Jones]] | [[NASDAQ composite]] | [[S&P 500 Index]]
 
