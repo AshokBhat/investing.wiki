@@ -5,6 +5,9 @@ Welcome to the investing wiki!
 * [[Inflation]] | [[Deflation]]
 * [[GDP]]
 
+## Investing
+* [[Stocks]] | [[Bonds]] | [[Gold]] | [[Mutual funds]]
+
 ## Indices
 * [[BSE Sensex]] | [[Nifty]]
 * [[NASDAQ]] | [[Dow Jones]] 
