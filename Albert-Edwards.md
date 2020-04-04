@@ -3,7 +3,7 @@
 * Perma-Bear
 ## Financial Ice Age in the USA
 * Negative bond yields
-* Helicopter money
+* [[Helicopter money]]
 
 ## See also  
 * 
