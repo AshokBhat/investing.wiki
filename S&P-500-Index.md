@@ -1,9 +1,13 @@
+## About
+* [[Stock market index]] 
+* Measures the stock performance of 500 large companies listed on stock exchanges in the United States
+* Best representation of the U.S. stock market
 
-Foundation	March 4, 1957; 63 years ago[1]
-Operator	S&P Dow Jones Indices[2]
-Exchanges	NYSE, NASDAQ, Cboe BZX Exchange
-Constituents	505[3]
-Type	Large-cap[2]
-Market cap	US$28.1 trillion
-(as of December 31, 2019)[4]
-Weighting method	Free-float capitalization-weighted[5]
+## Details
+* Constituents - 505
+* Type: Large cap
+* Weighting method - Free-float capitalization-weighted
+
+## See also
+* [[Dow Jones]] | [[NASDAQ composite]] | [[S&P 500]]
+
