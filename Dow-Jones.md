@@ -1,5 +1,5 @@
 ## About
-* Stock Market index
+* [[Stock Market Index]]
 * Dow Jones Industrial Average, Dow Jones, or simply the Dow
 * Measures the stock performance of 30 large companies listed on stock exchanges in the United States. 
 
