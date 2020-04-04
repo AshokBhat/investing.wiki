@@ -1,5 +1,5 @@
 ## About
-* Stock market index of the common stocks and similar securities listed on the [[Nasdaq]] stock market
+* [[Stock market index]] of the common stocks and similar securities listed on the [[Nasdaq]] stock market
 * Heavily weighted towards technology companies
 
 ## NASDAQ-100
