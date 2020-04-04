@@ -7,4 +7,4 @@
 * Accounts for over 90% of the NASDAQ Composite's movement
 
 ## See also
-* [[Dow Jones]] | [[NASDAQ composite]] | [[S&P 500]]
+* [[Dow Jones]] | [[NASDAQ composite]] | [[S&P 500 Index|S-n-P 500 Index]]
