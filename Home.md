@@ -6,7 +6,7 @@ Welcome to the investing wiki!
 * [[GDP]]
 
 ## Investing
-* [[Stocks]] | [[Bonds]] | [[Gold]] | [[Mutual funds]]
+* [[Stock]] | [[Bond]] | [[Gold]] | [[Mutual fund]]
 * [[IPO]]
 * [[Market Cap]] | [[PE ratio]] 
 
