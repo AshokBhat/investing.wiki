@@ -7,4 +7,4 @@
 * To protect against a fall in the price of a stock below a specified price. 
 
 ## See also  
-* [[Call option]]
+* [[Call option]] | [[Put option]] | [[Put-call ratio]]
