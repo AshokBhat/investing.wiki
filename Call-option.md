@@ -3,3 +3,4 @@
 * Buyer pays a fee (called a premium) to the Seller. 
 ## See also  
 * [[Put option]]
+* [[Put-Call ratio]]
