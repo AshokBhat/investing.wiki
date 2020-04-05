@@ -16,7 +16,7 @@ Welcome to the investing wiki!
 * [[FTSE]]
 
 ## Central banks
-* [[Federal Reserve]] | [[BoE]] | [[RBI]]
+* [[Federal Reserve]] | [[ECB]] | [[BoJ|Bank of Japan]] | [[BoE|Bank of England]] | [[RBI]]
 
 ## Topics
 * [[Fundamental analysis]] | [[Technical analysis]] 
