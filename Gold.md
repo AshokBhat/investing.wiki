@@ -5,11 +5,6 @@
 ![](https://goldprice.org/charts/history/gold_5_year_o_gbp_x.png)
 ![](https://goldprice.org/charts/history/gold_5_year_o_inr_x.png)
 
-## Price per ounce (last 10 years)
-![](https://goldprice.org/charts/history/gold_10_year_o_usd_x.png)
-![](https://goldprice.org/charts/history/gold_10_year_o_gbp_x.png)
-![](https://goldprice.org/charts/history/gold_10_year_o_inr_x.png)
-
 ## Price per ounce (last 20 years)
 ![](https://goldprice.org/charts/history/gold_20_year_o_usd_x.png)
 ![](https://goldprice.org/charts/history/gold_20_year_o_gbp_x.png)
