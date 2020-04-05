@@ -36,5 +36,14 @@
 |Spain|	281.6	|19.7%|
 |Austria|	280.0	|54.9%|
 
+## World holdings (2011)
+|Type|	In tons	|% of Total|
+|-|-|-|
+|Total	|171,300	|100%|
+|Jewellery|	84,300	|49.2%|
+|Investment|	33,000	|19.26%|
+|Central banks|	29,500	|17.2%|
+|Industrial|	20,800	|12.14%|
+|Unaccounted|	3,700	|2.2%|
 ## See also  
 * 
