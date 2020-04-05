@@ -1,4 +1,4 @@
-## Reserves (Apr 2020)
+## [[Gold]] Reserves (Apr 2020)
 |Country/Organization|	In tons	|% of reserves|
 |-|-|-|
 |United States	|8,133.5|	78.2%|
@@ -24,4 +24,4 @@
 |Spain|	281.6	|19.7%|
 |Austria|	280.0	|54.9%|
 ## See also  
-* 
+* [[Gold]] 
