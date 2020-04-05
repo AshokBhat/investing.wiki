@@ -11,12 +11,15 @@ Welcome to the investing wiki!
 * [[Market Cap]] | [[PE ratio]] 
 
 ## Indices
-* [[BSE Sensex]] | [[Nifty]]
-* [[NASDAQ]] | [[Dow Jones]] 
-* [[FTSE]]
+* India: [[BSE Sensex]] | [[Nifty]]
+* USA : [[NASDAQ]] | [[Dow Jones]] | [[S&P 500| S-n-P 500 Index]]
+* Europe: [[FTSE]]
 
-## Central banks
-* [[Federal Reserve]] | [[ECB]] | [[BoJ|Bank of Japan]] | [[BoE|Bank of England]] | [[RBI]]
+## Topics
+* Central Banks : [[Federal Reserve]] | [[ECB]] | [[BoJ|Bank of Japan]] | [[BoE|Bank of England]] | [[RBI]]
+* Currencies: [[USD]] | [[GBP]] | [[JPY]] | [[Euro]] | [[INR]]
+* 
+
 
 ## Topics
 * [[Fundamental analysis]] | [[Technical analysis]] 
