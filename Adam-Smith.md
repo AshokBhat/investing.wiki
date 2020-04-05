@@ -1,6 +1,7 @@
 ## About
-* Scottish economist, philosopher and author
 * Recognized as 'The Father of Economics'
+* Scottish economist, philosopher and author
+* 1723-1790
 
 ## Famous works
 * [[The Theory of Moral Sentiments]] (1759) 
