@@ -12,7 +12,7 @@ Welcome to the investing wiki!
 
 ## Indices
 * India: [[BSE Sensex]] | [[NIFTY 50]]
-* USA : [[NASDAQ]] | [[Dow Jones]] | [[S&P 500| S-n-P 500 Index]]
+* USA : [[NASDAQ]] | [[Dow Jones]] | [[S&P 500|S-n-P 500 Index]]
 * Europe: [[FTSE]]
 
 ## Topics
