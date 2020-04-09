@@ -1,7 +1,7 @@
 Welcome to the investing wiki!
 
 ## Economics
-* [[Macroeconomics]] | [[Microeconomics]]
+* [[Economics]] | [[Macroeconomics]] | [[Microeconomics]]
 * [[Inflation]] | [[Deflation]]
 * [[GDP]]
 
