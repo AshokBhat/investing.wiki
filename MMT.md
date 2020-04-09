@@ -1,5 +1,5 @@
 ## About
-* Modern Monetary Theory
+* [[Modern Monetary Theory]]
  
 ## See also  
 * [QE] 
