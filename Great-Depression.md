@@ -7,4 +7,4 @@
 * Peak global unemploy­ment: 24.9% (1933)
 
 ## See also  
-* [[1929 crash]]
+* [[1929 Wall Street crash]]
