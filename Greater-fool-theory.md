@@ -1,4 +1,6 @@
-![](https://4.bp.blogspot.com/-XZVKOoM2njQ/Tq1oI3cy5xI/AAAAAAAAAAw/lmMNAFqz4nI/s1600/the-greater-fool-theory_illustrated.jpg)
+## About
+* Make money from securities, whether they are overvalued or not
+* By selling them to a greater fool.
 
 ## See also  
 * 
