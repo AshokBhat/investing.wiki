@@ -7,7 +7,7 @@
 * Does not reflect differences in the [[cost of living]] and the [[inflation]] rates of the countries
 
 ## GDP (PPP) per capita
-* Accounts for cost-of-living and inflation differences across countries
+* Accounts for [[cost-of-living]] and [[inflation]] differences across countries
 
 ## See also
 * 
