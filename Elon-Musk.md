@@ -1,4 +1,4 @@
 ## About
-* TBD
+* CEO of [[Tesla]] and [[SpaceX]] 
 ## See also  
 * 
