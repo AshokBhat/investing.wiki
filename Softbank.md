@@ -1,4 +1,4 @@
 ## About
-* TBD
+* Japanese conglomerate 
 ## See also  
-* 
+* [[Vision Fund]] | [[Masayoshi Son]]

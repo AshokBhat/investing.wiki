@@ -1,4 +1,5 @@
 ## About
-* TBD
+* An individual or institution that legally owns one or more shares of [[stock]] in a public or private corporation
+
 ## See also  
 * 

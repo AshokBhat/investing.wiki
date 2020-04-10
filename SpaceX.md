@@ -1,4 +1,6 @@
 ## About
-* TBD
+* American aerospace manufacturer and space transportation services
+* CEO: [[Elon Musk]]
+
 ## See also  
 * 

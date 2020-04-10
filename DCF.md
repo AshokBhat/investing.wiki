@@ -1,4 +1,5 @@
 ## About
-* TBD
+* Discounted Cash Flow 
+* A method of valuation
 ## See also  
 * 
