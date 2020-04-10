@@ -11,9 +11,9 @@
 ## Indian market
 |Type|Market cap|
 |-|-|
-|Large cap| > 30,000 Cr|
-|Mid cap  | > 3,000 Cr|
-|Small cap| < 3,000 Cr|
+|Large cap| > 30K Cr|
+|Mid cap  | 3K-30K Cr|
+|Small cap| < 3K Cr|
 
 ## See also  
 * 
