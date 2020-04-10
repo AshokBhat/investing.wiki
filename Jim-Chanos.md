@@ -4,7 +4,7 @@
 * President and founder of Kynikos Associates, a New York City registered investment advisor focused on [[short selling]]
 
 ## Major shorts
-* [[Enron]]
+* Enron
 * [[Tesla]]
 
 ## See also  
