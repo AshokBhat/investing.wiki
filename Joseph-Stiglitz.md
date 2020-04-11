@@ -1,9 +1,9 @@
 ## About
 * American economist
-* Nobel laureate in economics
+* Winner of [[Nobel prize in economics]]
 * University Professor at Columbia University
-* Chief economist of the Roosevelt Institute
-* Born in 1943
+* 1943-
+* Age: 77 years (in 2020)
  
 ## See also  
 * 
