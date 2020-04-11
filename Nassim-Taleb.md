@@ -11,4 +11,4 @@
 * [[Skin in the Game]] (2018)
 
 ## See also  
-* [[Black Swan]]
+* [[Black Swan Theory]]
