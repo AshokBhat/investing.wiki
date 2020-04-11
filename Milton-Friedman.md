@@ -2,12 +2,12 @@
 * American economist
 * Best known for his strong belief in free-market capitalism
 * His economic theories become [[monetarism]], which built on and overturned important parts of [[Keynesian economics]].
+* Winner of [[Nobel Prize in Economics]]
 
 ## Quotes
 * There's no such thing as a free lunch.
 * Inflation is taxation without legislation.
 * Nothing is so permanent as a temporary government program.
-* Inflation is the one form of taxation that can be imposed without legislation.
 * The government solution to a problem is usually as bad as the problem.
 
 ## See also  
