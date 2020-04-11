@@ -2,7 +2,7 @@
 
 ## Functions
 * Medium of exchange
-* Measure of value
+* Unit of account
 * Store of value
 
 ## See also  
