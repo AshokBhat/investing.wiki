@@ -7,3 +7,4 @@
 * [[Joseph Stiglitz]]
 * [[Friedrich Hayek]]
 * [[William Sharpe]]
+* [[Daniel Kahneman]]
