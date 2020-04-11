@@ -3,4 +3,4 @@
 * Co-founded by [[Bill Gates]]
 
 ## See also  
-* 
+* [[Google]] | [[Microsoft]] | [[Amazon]]
