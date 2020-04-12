@@ -16,7 +16,7 @@ Welcome to the investing wiki!
 * Europe: [[FTSE]]
 
 ## Topics
-* Central Banks : [[Federal Reserve]] | [[ECB]] | [[BoJ|Bank of Japan]] | [[BoE|Bank of England]] | [[RBI]]
+* [[Central Bank]]s : [[Federal Reserve]] | [[ECB]] | [[BoJ|Bank of Japan]] | [[BoE|Bank of England]] | [[RBI]]
 * Currencies: [[USD]] | [[GBP]] | [[JPY]] | [[Euro]] | [[INR]]
 * Exchanges: [[NYSE]] | [[NASDAQ]] | [[LSE]] | [[BSE]] | [[NSE]]
 
