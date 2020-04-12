@@ -7,4 +7,4 @@
 * WeWork
 
 ## See also  
-* 
+* [[SoftBank]]
