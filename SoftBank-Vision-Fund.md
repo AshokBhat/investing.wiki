@@ -6,5 +6,8 @@
 ## Investments
 * WeWork
 
+## Investors
+![](https://pbs.twimg.com/media/DgHuYU4UEAAc2Wr.jpg)
+
 ## See also  
 * [[SoftBank]]
