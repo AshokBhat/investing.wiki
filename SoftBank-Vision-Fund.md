@@ -10,7 +10,9 @@ Around 90 investments including
 * Uber, Ola, Grab and Didi
 
 ## Investors
-![](https://pbs.twimg.com/media/DgHuYU4UEAAc2Wr.jpg)
+* Sovereigns: Saudi Arabia PIF ($45 billion) and Abu Dhabi Mubadala ($15 billion)
+* Companies: Apple, Qualcomm, Foxconn, and Sharp
+* SoftBank: $28 billion
 
 ## See also  
 * [[SoftBank]]
