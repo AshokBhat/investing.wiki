@@ -1,5 +1,5 @@
 ## About
-* Jack Bogle (May 8, 1929 – January 16, 2019)
+* Jack Bogle (1929 – 2019) (Age 89)
 * American investor, business magnate, and philanthropist
 * Founder and chief executive of [[The Vanguard Group]]
 * Credited with creating the first [[index fund]]
@@ -24,4 +24,4 @@ Eight basic rules for investors
   * Considered a classic within the investment community
 
 ## See also  
-* 
+* [[Index fund]]
