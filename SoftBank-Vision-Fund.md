@@ -1,7 +1,7 @@
 ## About
-* A subsidiary of [[SoftBank]]
-* Size: $100 billion
-* Sectors: IoT, AI, robotics, bio tech, cloud technologies and software, consumer internet businesses, financial technology, and mobile apps
+* SoftBank's investment vehicle
+* $100 billion
+* Invests in emerging technologies like artificial intelligence, robotics and the internet of things
 
 ## Investments
 * WeWork
