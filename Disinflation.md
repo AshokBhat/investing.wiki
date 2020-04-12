@@ -1,4 +1,6 @@
 ## About
-* TBD
+* Decrease in the rate of inflation
 ## See also  
-* 
+* [[Inflation]]
+* [[Deflation]]
+* [[Hyperinflation]]
