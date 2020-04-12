@@ -2,7 +2,7 @@
 * A market in which people trade financial [[securities|security]] and [[derivatives|derivative]] at low transaction costs.
 
 ## Markets
-* [[Capital market]] - [[Stock market]], [[Bond market]]
+* [[Capital market]] - [[Stock market]], Bond market
 * Commodity market - trading of commodities.
 * [[Money market]]s - Short term debt financing and investment.
 * Derivatives markets - Instruments for the management of financial risk
