@@ -1,4 +1,4 @@
 ## About
 * Japanese conglomerate 
 ## See also  
-* [[Vision Fund]] | [[Masayoshi Son]]
+* [[SoftBank Vision Fund]] | [[Masayoshi Son]]
