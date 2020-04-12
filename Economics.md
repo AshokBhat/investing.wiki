@@ -4,7 +4,7 @@
 ## Schools of thought
 * [[Classical economics]]
 * [[Keynesian economics]]
-* [[Austrian school]]
+* [[Austrian economics]]
 * [[Monetarism]]
 * [[Marxian economics]]
 
