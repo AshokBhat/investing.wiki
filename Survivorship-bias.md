@@ -1,6 +1,6 @@
 ## About
-* Logical error of concentrating on the people or things that made it past some selection process and overlooking those that did not, typically because of their lack of visibility
-* Can lead to false conclusions in several different ways
+* Logical error of concentrating on the people or things that made it past some selection process and overlooking those that did not
+* Can lead to false conclusions
 * A form of selection bias.
 
 ## An example
