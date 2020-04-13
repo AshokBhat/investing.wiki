@@ -9,7 +9,7 @@
 * T-Mobile USA (24%)
 
 ## Vision fund
-* Runs Vision Fund
+* Runs [[Vision Fund]]
 
 ## See also  
 * [[SoftBank Vision Fund]] | [[Masayoshi Son]]
