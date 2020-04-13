@@ -1,5 +1,5 @@
 ## About
-* SoftBank's investment vehicle
+* World's largest technology-focused venture capital fund, run by [[SoftBank]]
 * $97 billion [[private equity]] fund
 * Invests in emerging technologies like artificial intelligence, robotics and the internet of things
 * 2016-2030 (Life span of 14 years)
