@@ -7,6 +7,7 @@
 * [[Austrian economics]]
 * [[Monetarism]]
 * [[Marxian economics]]
+* [[Behavioral economics]]
 
 ## See also  
 * [[Macroeconomics]] | [[Microeconomics]]
