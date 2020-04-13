@@ -5,7 +5,7 @@
 * Awarded 1974 Nobel Memorial Prize in Economic Sciences
 
 ## Book
-* The Road to Serfdom
+* [[The Road to Serfdom]]
 
 ## See also  
 * [[Austrian Economics]]
