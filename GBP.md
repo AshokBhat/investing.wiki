@@ -4,3 +4,5 @@
 
 ## See also  
 * [[USD]] | [[GBP]] | [[JPY]] | [[Euro]] | [[INR]]
+* [[Economy of UK]] 
+* [[Bank of England]]
