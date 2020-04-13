@@ -1,5 +1,13 @@
 ## About
-* TBD
+* Among the top 10 economies of the world.
+* Of the world's 500 largest companies, 26 are headquartered in the UK.
+
+## Key sectors
+The service sector dominates, contributing around 80% of GDP
+* Financial services industry is particularly important, London is the second-largest financial centre in the world
+* Aerospace industry is the second-largest national aerospace industry
+* Pharmaceutical industry, the tenth-largest in the world
+
 ## Metrics
 |Metric|Value|Comments|
 |-|-|-|
