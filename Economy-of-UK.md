@@ -4,9 +4,9 @@
 
 ## Key sectors
 The service sector dominates, contributing around 80% of GDP
-* Financial services industry is particularly important, London is the second-largest financial centre in the world
-* Aerospace industry is the second-largest national aerospace industry
-* Pharmaceutical industry, the tenth-largest in the world
+* Financial services industry most important with London being the second-largest financial centre in the world
+* Aerospace industry - 2nd in the world
+* Pharmaceutical industry - 10th in the world
 
 ## Metrics
 |Metric|Value|Comments|
