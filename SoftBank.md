@@ -1,4 +1,4 @@
-## Softbank Group
+## SoftBank Group
 * Japanese multinational conglomerate holding company
 * CEO: [[Masayoshi Son]]
 
@@ -12,7 +12,7 @@ Some of the companies include
 * Yahoo Japan (48.17%)
 
 ## Vision fund
-* Runs [[Vision Fund]]
+* Runs [[Vision Fund|SoftBank Vision Fund]]
 
 ## See also  
 * [[SoftBank Vision Fund]] | [[Masayoshi Son]]
