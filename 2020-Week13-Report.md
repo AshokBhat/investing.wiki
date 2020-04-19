@@ -5,6 +5,10 @@
 * TCS freezes salary hikes
 * Coronavirus - Cases: 2,394,246 Deaths: 164,527 Recovered: 614,905
 
+### Market 
+* Discounting FY20, Looking at FY21 earnings
+* Positive - Fed Put, hope that medical advances will happen
+
 ### Gold
 | Item | GBP|USD|
 |-|-|-|
