@@ -8,6 +8,7 @@
 ### Market 
 * Discounting FY20, Looking at FY21 earnings
 * Positive - Fed Put, hope that medical advances will happen
+* Ignoring all the negative news, as they are not as negative as previous weeks
 
 ### Gold
 | Item | GBP|USD|
