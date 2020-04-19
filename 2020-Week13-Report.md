@@ -17,3 +17,12 @@
 |GBP to INR | 95.70 ||
 |GBP to USD | 1.25  ||
 |USD to INR | 76.50 ||
+
+## US stocks
+|Index|Friday's Close|Week’s Change|% Change YTD|
+|-|-|-|-|
+|DJIA|24,242|523|-15.05%|
+|S&P 500|2,874|84|-11.03%|
+|Nasdaq Composite|8,650|496|-3.59%|
+|S&P MidCap 400|1,561|-24|-24.31%|
+|Russell 2000|1,229|-17|-26.33%|
