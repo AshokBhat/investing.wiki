@@ -1,7 +1,7 @@
 ## Major economic news
 * Google and Microsoft - Slowdown or freeze of hiring
 * TCS freezes salary hikes
-* Coronavirus Cases: 2,394,246, Deaths: 164,527, Recovered: 614,905
+* Coronavirus - Cases: 2,394,246 Deaths: 164,527 Recovered: 614,905
 
 ## Gold
 | Item | GBP|USD|
