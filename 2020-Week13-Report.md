@@ -1,9 +1,11 @@
-## Major economic news
+## 2020-Week13-Apr13-17
+
+### Major economic news
 * Google and Microsoft - Slowdown or freeze of hiring
 * TCS freezes salary hikes
 * Coronavirus - Cases: 2,394,246 Deaths: 164,527 Recovered: 614,905
 
-## Gold
+### Gold
 | Item | GBP|USD|
 |-|-|-|
 |Current Price	|£1,347.24	|$1,685.16|
@@ -11,14 +13,14 @@
 |Week Low	|£1,345.77	|$1,678.75|
 |Week Change	|£-6.33 (-0.47%)|$-2.01 (-0.12%)|
 
-## Exchange rates
+### Exchange rates
 | Currency | Rate| Change |
 |-|-|-|
 |GBP to INR | 95.70 ||
 |GBP to USD | 1.25  ||
 |USD to INR | 76.50 ||
 
-## US stocks
+### US stocks
 |Index|Friday's Close|Week’s Change|% Change YTD|
 |-|-|-|-|
 |DJIA|24,242|523|-15.05%|
