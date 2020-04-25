@@ -29,8 +29,8 @@ Source: https://www.gold.co.uk/gold-price/
 ### US stocks
 |Index|Friday's Close|Week’s Change|% Change YTD|
 |-|-|-|-|
-|DJIA|24,242|523|-15.05%|
-|S&P 500|2,874|84|-11.03%|
-|Nasdaq Composite|8,650|496|-3.59%|
-|S&P MidCap 400|1,561|-24|-24.31%|
-|Russell 2000|1,229|-17|-26.33%|
+|DJIA|23,775.27|-467.22|-16.69%|
+|S&P 500|2,836.74|-37.82|-12.20%|
+|Nasdaq Composite|8,634.52|-15.62|-3.77%|
+|S&P MidCap 400|1,550.37|-11.06|-24.85%|
+|Russell 2000|1,233.05|3.95|-26.10%|
