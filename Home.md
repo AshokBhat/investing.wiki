@@ -21,8 +21,25 @@ Welcome to the investing wiki!
 
 ## People
 ### Famous investors
-* [[Warren Buffett]] | [[Charlie Munger]] | [[Peter Lynch]] 
+* [[Warren Buffett]] | [[Charlie Munger]] | [[Benjamin Graham]] | [[Peter Lynch]] 
 ### Economists
 * [[Adam Smith]] | [[Keynes| John Keynes]]
 * Nobel Laureates: [[Milton Friedman]] | [[Joseph Stiglitz]] | [[Friedrich Hayek]] | [[William Sharpe]] | [[Daniel Kahneman]]
-* [[Peter Schiff]] | [[Jim Grant]] 
+* [[Peter Schiff]] | [[Jim Grant]] | [[Nassim Taleb]]
+
+## Books and publications
+### Papers
+* [[WSJ|The Wall Street Journal]] | [[FT|Financial Times]] | [[The Economist]]
+### Economics 
+* [[Wealth of Nations]] (1776)
+* [[Fooled by Randomness]] (2001)
+* [[The Black Swan]] (2007–2010)
+* [[Antifragile]] (2012)
+* [[Skin in the Game]] (2018)
+* [[Thinking Fast and Slow]] 
+
+### Investment
+* [[One Up on Wall Street]] (1989)
+* [[Beating the Street]] (1994)
+* [[The Intelligent Investor]]
+* [[Security Analysis]]
