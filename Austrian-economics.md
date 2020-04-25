@@ -3,6 +3,6 @@
 * Strive to solve complex economic issues by conducting "thought experiments."
 ### Beliefs
 * Emphasizes the organizing power of markets
-* Business cycles are caused by distortion in interest rates due to the government's attempt to control money.
+* [[Business cycle]]s are caused by distortion in interest rates due to the government's attempt to control money.
 ## See also  
 * [[Friedrich Hayek]]
