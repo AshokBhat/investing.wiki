@@ -13,9 +13,9 @@
 * Economies: [[UK|Economy of the UK]] | [[USA|Economy of the USA]] | [[India|Economy of India]] | [[Japan|Economy of Japan]] | [[China|Economy of China]]
 
 ## Analysis
-### [[Fundamental analysis]]
+### Fundamental analysis
 * [[Market Cap]] | [[PE ratio]] 
-### [[Technical analysis]]
+### Technical analysis
 * [[Moving average]] : [[SMA]] | [[50 DMA]] | [[200 DMA]] | [[Golden Cross]] | [[Death cross]]
 * [[MACD]] | [[EMA]]  | [[RSI]]
 
@@ -38,7 +38,6 @@
 * [[Antifragile]] (2012)
 * [[Skin in the Game]] (2018)
 * [[Thinking Fast and Slow]] (2011)
-
 ### Investment
 * [[Security Analysis]] (1934)
 * [[The Intelligent Investor]] (1949)
