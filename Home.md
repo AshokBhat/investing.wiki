@@ -10,6 +10,8 @@ Welcome to the investing wiki!
 * [[IPO]]
 * [[Market Cap]] | [[PE ratio]] 
 * [[Derivative]] : [[Futures]] | [[Options]] | [[Swaps]]
+
+
 ## Indices
 * India: [[BSE Sensex]] | [[NIFTY 50]]
 * USA : [[NASDAQ]] | [[Dow Jones]] | [[S&P 500|S-n-P 500 Index]]
@@ -20,9 +22,12 @@ Welcome to the investing wiki!
 * Currencies: [[USD]] | [[GBP]] | [[JPY]] | [[Euro]] | [[INR]]
 * Exchanges: [[NYSE]] | [[NASDAQ]] | [[LSE]] | [[BSE]] | [[NSE]]
 
-## Topics
-* [[Fundamental analysis]] | [[Technical analysis]] 
-* [[Value Investing]] 
+
+### [[Fundamental analysis]]
+### [[Technical analysis]]
+* [[Moving average]] : [[SMA]] | [[50 DMA]] | [[200 DMA]] | [[Golden Cross]] | [[Death cross]]
+* [[MACD]] | [[EMA]] 
+* [[RSI]]
 
 ## Famous investors
 * [[Warren Buffett]]
