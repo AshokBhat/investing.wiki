@@ -29,7 +29,13 @@ Welcome to the investing wiki!
 * [[MACD]] | [[EMA]] 
 * [[RSI]]
 
-## Famous investors
-* [[Warren Buffett]]
-* [[Charlie Munger]]
-
+## People
+### Famous investors
+* [[Warren Buffett]] | [[Charlie Munger]]
+### Economists
+* [[Adam Smith]]
+* [[Milton Friedman]]
+* [[Joseph Stiglitz]]
+* [[Friedrich Hayek]]
+* [[William Sharpe]]
+* [[Daniel Kahneman]]
