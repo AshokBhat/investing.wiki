@@ -1,5 +1,3 @@
-Welcome to the investing wiki!
-
 ## Economics
 * [[Economics]] | [[Macroeconomics]] | [[Microeconomics]] | [[Inflation]] | [[Deflation]] | [[GDP]]
 
@@ -13,6 +11,7 @@ Welcome to the investing wiki!
 * [[Central Bank]]s : [[Federal Reserve]] | [[ECB]] | [[BoJ|Bank of Japan]] | [[BoE|Bank of England]] | [[RBI]]
 * Currencies: [[USD]] | [[GBP]] | [[JPY]] | [[Euro]] | [[INR]]
 
+## Analysis
 ### [[Fundamental analysis]]
 * [[Market Cap]] | [[PE ratio]] 
 ### [[Technical analysis]]
@@ -44,3 +43,4 @@ Welcome to the investing wiki!
 * [[The Intelligent Investor]]
 * [[One Up on Wall Street]] (1989)
 * [[Beating the Street]] (1994)
+* [[Common Sense on Mutual Funds]]: New Imperatives for the Intelligent Investor
