@@ -1,5 +1,3 @@
-## Weekly Report 2020 Wk13
-
 ### Major economic news
 * Google and Microsoft - Slowdown or freeze of hiring
 * TCS freezes salary hikes
