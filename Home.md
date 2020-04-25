@@ -37,11 +37,11 @@
 * [[The Black Swan]] (2007–2010)
 * [[Antifragile]] (2012)
 * [[Skin in the Game]] (2018)
-* [[Thinking Fast and Slow]] 
+* [[Thinking Fast and Slow]] (2011)
 
 ### Investment
-* [[Security Analysis]]
-* [[The Intelligent Investor]]
+* [[Security Analysis]] (1934)
+* [[The Intelligent Investor]] (1949)
 * [[One Up on Wall Street]] (1989)
 * [[Beating the Street]] (1994)
-* [[Common Sense on Mutual Funds]]: New Imperatives for the Intelligent Investor
+* [[Common Sense on Mutual Funds]] (1999)
