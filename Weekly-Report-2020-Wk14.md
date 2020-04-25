@@ -19,6 +19,7 @@
 |Week High	|£1,430.68	|$1,769.10|
 |Week Low	|£1,340.81	|$1,662.80|
 |Week Change	|£+50.65 (3.76%)|$44.04 (2.62%)|
+
 Source: https://www.gold.co.uk/gold-price/
 
 ### Exchange rates
