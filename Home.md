@@ -13,24 +13,28 @@
 * Economies: [[UK|Economy of the UK]] | [[USA|Economy of the USA]] | [[India|Economy of India]] | [[Japan|Economy of Japan]] | [[China|Economy of China]]
 
 ## Analysis
-### Fundamental analysis
+Fundamental analysis
 * [[Market Cap]] | [[PE ratio]] 
-### Technical analysis
+
+Technical analysis
 * [[Moving average]] : [[SMA]] | [[50 DMA]] | [[200 DMA]] | [[Golden Cross]] | [[Death cross]]
 * [[MACD]] | [[EMA]]  | [[RSI]]
 
 ## People
-### Famous investors
+
+Famous investors
 * [[Warren Buffett]] | [[Charlie Munger]] | [[Benjamin Graham]] | [[Peter Lynch]] 
-### Economists
+
+Economists
 * [[Adam Smith]] | [[Keynes| John Keynes]]
 * Nobel Laureates: [[Milton Friedman]] | [[Joseph Stiglitz]] | [[Friedrich Hayek]] | [[William Sharpe]] | [[Daniel Kahneman]]
 * [[Peter Schiff]] | [[Jim Grant]] | [[Nassim Taleb]]
 
 ## Books and publications
-### Papers
+Papers
 * [[WSJ|The Wall Street Journal]] | [[FT|Financial Times]] | [[The Economist]]
-### Economics 
+
+Economics 
 * [[The Theory of Moral Sentiments]] (1759)
 * [[Wealth of Nations]] (1776)
 * [[Fooled by Randomness]] (2001)
@@ -38,7 +42,8 @@
 * [[Antifragile]] (2012)
 * [[Skin in the Game]] (2018)
 * [[Thinking Fast and Slow]] (2011)
-### Investment
+
+Investment
 * [[Security Analysis]] (1934)
 * [[The Intelligent Investor]] (1949)
 * [[One Up on Wall Street]] (1989)
