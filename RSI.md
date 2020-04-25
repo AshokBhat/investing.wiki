@@ -7,13 +7,13 @@
 * Measured on a scale from 0 to 100
 * High and low levels marked at 70 and 30
 
-### Interpretation
 ![](https://upload.wikimedia.org/wikipedia/commons/6/67/RSIwiki.gif)
+
 * More than 70 - Overbought - Sell
 * Less than 30 - Oversold - Buy
 * Between 30 and 70 - No trend
 
-## History
+### History
 * Developed by J. Welles Wilder and published in a 1978 book, New Concepts in Technical Trading Systems
 
 ## See also  
