@@ -10,6 +10,7 @@
 * Exchanges: [[NYSE]] | [[NASDAQ]] | [[LSE]] | [[BSE]] | [[NSE]]
 * [[Central Bank]]s : [[Federal Reserve]] | [[ECB]] | [[BoJ|Bank of Japan]] | [[BoE|Bank of England]] | [[RBI]]
 * Currencies: [[USD]] | [[GBP]] | [[JPY]] | [[Euro]] | [[INR]]
+* Economies: [[UK|Economy of the UK]] | [[USA|Economy of the USA]] | [[India|Economy of India]] | [[Japan|Economy of Japan]] | [[China|Economy of China]]
 
 ## Analysis
 ### [[Fundamental analysis]]
