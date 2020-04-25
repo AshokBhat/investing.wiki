@@ -18,8 +18,6 @@ Books
 * [[Skin in the Game]] (2018)
 * [[Thinking Fast and Slow]] (2011)
 
-
-
 ## Investing
 * [[Stock]] | [[Bond]] | [[Gold]] | [[Mutual fund]]
 * [[Derivative]] : [[Futures]] | [[Options]] | [[Swaps]]
@@ -35,6 +33,7 @@ Technical analysis
 
 Famous investors
 * [[Warren Buffett]] | [[Charlie Munger]] | [[Benjamin Graham]] | [[Peter Lynch]] 
+* [[Jack Bogle]] 
 
 Papers
 * [[WSJ|The Wall Street Journal]] | [[FT|Financial Times]] | [[The Economist]]
