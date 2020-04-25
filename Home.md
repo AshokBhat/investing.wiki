@@ -38,7 +38,7 @@ Famous investors
 Papers
 * [[WSJ|The Wall Street Journal]] | [[FT|Financial Times]] | [[The Economist]]
 
-Investment
+Books
 * [[Security Analysis]] (1934)
 * [[The Intelligent Investor]] (1949)
 * [[One Up on Wall Street]] (1989)
