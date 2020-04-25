@@ -9,7 +9,7 @@ Welcome to the investing wiki!
 * [[Stock]] | [[Bond]] | [[Gold]] | [[Mutual fund]]
 * [[IPO]]
 * [[Market Cap]] | [[PE ratio]] 
-
+* [[Derivative]] : [[Futures]] | [[Options]] | [[Swaps]]
 ## Indices
 * India: [[BSE Sensex]] | [[NIFTY 50]]
 * USA : [[NASDAQ]] | [[Dow Jones]] | [[S&P 500|S-n-P 500 Index]]
