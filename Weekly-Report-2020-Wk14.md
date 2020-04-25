@@ -37,4 +37,5 @@ Source: https://www.gold.co.uk/gold-price/
 |Nasdaq Composite|8,634.52|-15.62|-3.77%|
 |S&P MidCap 400|1,550.37|-11.06|-24.85%|
 |Russell 2000|1,233.05|3.95|-26.10%|
+
 Source: https://www.troweprice.com/
