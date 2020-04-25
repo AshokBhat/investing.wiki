@@ -1,7 +1,8 @@
+![](https://upload.wikimedia.org/wikipedia/commons/f/f9/MACDpicwiki.gif)
 ## About
-* TBD
+* Moving average convergence/divergence
+* Used in technical analysis of stock prices
+* Designed to reveal changes in the strength, direction, momentum, and duration of a trend in a stock's price
 
-## Illustration
-* ![](https://upload.wikimedia.org/wikipedia/commons/f/f9/MACDpicwiki.gif)
 ## See also  
-* 
+* [[200 DMA]] | [[50 DMA]]
