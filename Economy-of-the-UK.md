@@ -21,6 +21,8 @@
 |Exports|$795 billion (4th) | 2019|
 |Imports|$876 billion (5th) | 2018|
 
+### UK GDP 
+![](https://d3fy651gv2fhd3.cloudfront.net/charts/united-kingdom-gdp@1x.png?s=wgdpuk&projection=te&v=202003061721V20191105&d1=19200520)
 ### Base interest rate
 ![](https://miro.medium.com/max/640/0*5JqDCuVcVWwTjMlH.)
 
