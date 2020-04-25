@@ -27,5 +27,7 @@
 ### UK debt as % of GDP
 ![](https://www.economicshelp.org/wp-content/uploads/2020/04/uk-national-debt-since-1727-annotated.png.webp)
 
+### Who owns UK debt?
+![](https://www.economicshelp.org/wp-content/uploads/2013/09/who-owns-uk-debt2.jpg)
 ## See also  
 * [[GBP]] | [[Bank of England]]
