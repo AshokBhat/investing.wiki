@@ -1,4 +1,3 @@
-![](https://upload.wikimedia.org/wikipedia/commons/6/67/RSIwiki.gif)
 ## Relative Strength Index (RSI)
 * Used in [[Technical Analysis]] as a momentum oscillator
 * Provides signals that tell investors to buy when the security or currency is oversold and to sell when it is overbought.
@@ -9,9 +8,10 @@
 * High and low levels marked at 70 and 30
 
 ### Interpretation
-* > 70 - Overbought - Sell
-* < 30 - Oversold - Buy
-* 30-70 -  No trend
+![](https://upload.wikimedia.org/wikipedia/commons/6/67/RSIwiki.gif)
+* More than 70 - Overbought - Sell
+* Less than 30 - Oversold - Buy
+* Between 30 and 70 - No trend
 
 ## History
 * Developed by J. Welles Wilder and published in a 1978 book, New Concepts in Technical Trading Systems
