@@ -1,8 +1,10 @@
 ### Major economic news
 * Oil went negative
+* US Labor - 4.4 million new jobless claims, bringing the five-week total to more than 26 million.
 
 ### Market 
-* 
+* Minor change due to negative oil and other negative news
+
 ### Gold
 #### Historical Performance
 |Period	|Change (£)|	Change (%)|
