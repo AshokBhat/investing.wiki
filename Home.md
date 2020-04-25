@@ -21,7 +21,8 @@ Welcome to the investing wiki!
 
 ## People
 ### Famous investors
-* [[Warren Buffett]] | [[Charlie Munger]]
+* [[Warren Buffett]] | [[Charlie Munger]] | [[Peter Lynch]] 
 ### Economists
 * [[Adam Smith]]
-* [[Milton Friedman]] | [[Joseph Stiglitz]] | [[Friedrich Hayek]] | [[William Sharpe]] | [[Daniel Kahneman]]
+* Nobel Laureates: [[Milton Friedman]] | [[Joseph Stiglitz]] | [[Friedrich Hayek]] | [[William Sharpe]] | [[Daniel Kahneman]]
+* [[Peter Schiff]] | [[Jim Grant]] 
