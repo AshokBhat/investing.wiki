@@ -2,7 +2,7 @@
 * Among the top 10 economies of the world.
 * 26 of the largest 500 companies are headquartered in the UK.
 
-## Key sectors
+### Key sectors
 * 80% of GDP is services
 * Financial services industry - Most important 
    * London is the second-largest financial center in the world
@@ -24,6 +24,8 @@
 ### Base interest rate
 ![](https://miro.medium.com/max/640/0*5JqDCuVcVWwTjMlH.)
 
+### UK debt as % of GDP
+![](https://www.economicshelp.org/wp-content/uploads/2020/04/uk-national-debt-since-1727-annotated.png.webp)
 
 ## See also  
 * [[GBP]] | [[Bank of England]]
