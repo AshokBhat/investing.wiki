@@ -1,5 +1,5 @@
 ## About
-* US based E-commerce and cloud computing company
+* US-based e-commerce and cloud computing company
 ### Metrics
 
 ### Revenue
