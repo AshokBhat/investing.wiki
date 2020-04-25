@@ -1,6 +1,5 @@
 ![](https://upload.wikimedia.org/wikipedia/commons/6/67/RSIwiki.gif)
-## About
-* Relative Strength Index (RSI)
+## Relative Strength Index (RSI)
 * Used in [[Technical Analysis]] as a momentum oscillator
 * Provides signals that tell investors to buy when the security or currency is oversold and to sell when it is overbought.
 
