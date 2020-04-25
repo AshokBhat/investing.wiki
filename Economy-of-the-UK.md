@@ -25,6 +25,8 @@
 ![](https://d3fy651gv2fhd3.cloudfront.net/charts/united-kingdom-gdp@1x.png?s=wgdpuk&projection=te&v=202003061721V20191105&d1=19200520)
 ### Base interest rate
 ![](https://d3fy651gv2fhd3.cloudfront.net/charts/united-kingdom-interest-rate@1x.png?s=ukbrbase&v=202003261212V20191105&d1=19950502)
+### Inflation
+![](https://d3fy651gv2fhd3.cloudfront.net/charts/united-kingdom-inflation-cpi@1x.png?s=ukrpcjyr&v=202004221116V20191105&d1=20100428)
 
 ### UK debt as % of GDP
 ![](https://www.economicshelp.org/wp-content/uploads/2020/04/uk-national-debt-since-1727-annotated.png.webp)
