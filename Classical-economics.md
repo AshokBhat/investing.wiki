@@ -9,3 +9,4 @@
 * Laissez-faire approach
 ## See also  
 * [[Adam Smith]]
+* [[Keynesian Economics]]
