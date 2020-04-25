@@ -22,15 +22,17 @@
 |Imports|$876 billion (5th) | 2018|
 
 ### UK GDP 
-![](https://d3fy651gv2fhd3.cloudfront.net/charts/united-kingdom-gdp@1x.png?s=wgdpuk&projection=te&v=202003061721V20191105&d1=19200520)
+![](https://d3fy651gv2fhd3.cloudfront.net/charts/united-kingdom-gdp@1x.png?s=wgdpuk&projection=te&v=2020&d1=1920)
 ### Base interest rate
-![](https://d3fy651gv2fhd3.cloudfront.net/charts/united-kingdom-interest-rate@1x.png?s=ukbrbase&v=202003261212V20191105&d1=19950502)
-![](https://miro.medium.com/max/640/0*5JqDCuVcVWwTjMlH.)
+![](https://d3fy651gv2fhd3.cloudfront.net/charts/united-kingdom-interest-rate@1x.png?s=ukbrbase&v=2020&d1=1995)
 
 ### UK debt as % of GDP
 ![](https://www.economicshelp.org/wp-content/uploads/2020/04/uk-national-debt-since-1727-annotated.png.webp)
 
 ### Who owns UK debt?
 ![](https://www.economicshelp.org/wp-content/uploads/2013/09/who-owns-uk-debt2.jpg)
+
+## BoE Balance sheet
+![](https://d3fy651gv2fhd3.cloudfront.net/charts/united-kingdom-central-bank-balance-sheet@1x.png?s=unitedkincenbanbalsh&v=2020&d1=2010)
 ## See also  
 * [[GBP]] | [[Bank of England]]
