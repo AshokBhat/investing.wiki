@@ -18,3 +18,4 @@
 
 ## See also  
 * [[Technical Analysis]]
+* [[Moving average]] | [[MACD]] | [[RSI]]
