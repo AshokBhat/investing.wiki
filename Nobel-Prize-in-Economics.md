@@ -1,8 +1,8 @@
 ## About
-* Official name - The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel
+* Official name - `The Sveriges Riksbank Prize in Economic Sciences in Memory of Alfred Nobel`
 * Award for outstanding contributions to the field of [[economics]]
 
-## Noted laureates
+## Notable laureates
 * [[Milton Friedman]] 
 * [[Joseph Stiglitz]]
 * [[Friedrich Hayek]]
