@@ -1,4 +1,4 @@
-## 2020-Week13-Apr13-17
+## 2020-Week13 Apr 13-17
 
 ### Major economic news
 * Google and Microsoft - Slowdown or freeze of hiring
