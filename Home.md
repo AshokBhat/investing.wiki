@@ -31,6 +31,7 @@ Welcome to the investing wiki!
 ### Papers
 * [[WSJ|The Wall Street Journal]] | [[FT|Financial Times]] | [[The Economist]]
 ### Economics 
+* [[The Theory of Moral Sentiments]] (1759)
 * [[Wealth of Nations]] (1776)
 * [[Fooled by Randomness]] (2001)
 * [[The Black Swan]] (2007–2010)
@@ -39,7 +40,7 @@ Welcome to the investing wiki!
 * [[Thinking Fast and Slow]] 
 
 ### Investment
+* [[Security Analysis]]
+* [[The Intelligent Investor]]
 * [[One Up on Wall Street]] (1989)
 * [[Beating the Street]] (1994)
-* [[The Intelligent Investor]]
-* [[Security Analysis]]
