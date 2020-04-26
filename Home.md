@@ -5,7 +5,7 @@
 * Economies: [[UK|Economy of the UK]] | [[USA|Economy of the USA]] | [[India|Economy of India]] | [[Japan|Economy of Japan]] | [[China|Economy of China]]
 
 Economists
-* [[Adam Smith]] | [[Keynes| John Keynes]]
+* [[Adam Smith]] | [[Keynes]]
 * Nobel Laureates: [[Milton Friedman]] | [[Joseph Stiglitz]] | [[Friedrich Hayek]] | [[William Sharpe]] | [[Daniel Kahneman]]
 * [[Peter Schiff]] | [[Jim Grant]] | [[Nassim Taleb]]
 
