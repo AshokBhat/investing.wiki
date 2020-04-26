@@ -1,8 +1,10 @@
+
 ## Black swan theory
+
 A metaphor that describes an event that 
  * comes as a surprise
  * has a major effect
- * is often inappropriately rationalised after the fact with the benefit of hindsight. 
+ * is often inappropriately rationalized after the fact with the benefit of hindsight. 
 
 ## Details
 The theory was developed by [[Nassim Taleb]] to explain:
