@@ -1,6 +1,13 @@
 ![](https://cdn.wallstreetmojo.com/wp-content/uploads/2018/12/Sharpe-Ratio-Formula.jpg)
 ## About
-* Provides an ability to measure returns after accounting for the risks
-* Created by [[William Sharpe]]
+* Characterizes how well the return of an asset compensates the investor for the risk taken. 
+* Typically, a higher Sharpe ratio is better. But it has limitations.
+* Developed by [[William Sharpe]] in 1966
+
+### Definition
+* Defined as the difference between the returns of the investment and the risk-free return, divided by the [[standard deviation]] of the investment (i.e., its volatility)
+
+![](https://wikimedia.org/api/rest_v1/media/math/render/svg/e4e9275387f0d8268289e152b3da43671aae171c)
+
 ## See also  
-* 
+*  
