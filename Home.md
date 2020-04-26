@@ -29,7 +29,7 @@ Books
 Fundamental analysis
 * [[Market Cap]] | [[PE ratio]] 
 
-Technical analysis
+[[Technical analysis]]
 * [[Moving average]] : [[SMA]] | [[50 DMA]] | [[200 DMA]] | [[Golden Cross]] | [[Death cross]]
 * [[MACD]] | [[EMA]]  | [[RSI]]
 
