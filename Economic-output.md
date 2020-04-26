@@ -1,4 +1,4 @@
 ## About
-* TBD
+* Output in economics is the "quantity of goods or services produced in a given time period, by a firm, industry, or country", whether consumed or used for further production. 
 ## See also  
 * 
