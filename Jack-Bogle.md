@@ -1,7 +1,7 @@
 ## About
 * Jack Bogle (1929 – 2019) (Age 89)
 * American investor, business magnate, and philanthropist
-* Founder and chief executive of [[The Vanguard Group]]
+* Founder and chief executive of [[The Vanguard Group|Vanguard]]
 * Credited with creating the first [[index fund]]
 
 ## Philosophy
