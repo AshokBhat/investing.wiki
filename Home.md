@@ -46,3 +46,4 @@ Books
 * [[One Up on Wall Street]] (1989)
 * [[Beating the Street]] (1994)
 * [[Common Sense on Mutual Funds]] (1999)
+* [[How to Make Money in Stocks]] (2009)
