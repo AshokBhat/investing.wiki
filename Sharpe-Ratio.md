@@ -1,4 +1,3 @@
-![](https://cdn.wallstreetmojo.com/wp-content/uploads/2018/12/Sharpe-Ratio-Formula.jpg)
 ## About
 * Characterizes how well the return of an asset compensates the investor for the risk taken. 
 * Typically, a higher Sharpe ratio is better. But it has limitations.
