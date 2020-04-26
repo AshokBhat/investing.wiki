@@ -1,5 +1,5 @@
 ## About
-* Characterizes how well the return of an asset compensates the investor for the risk taken. 
+* Characterizes how well the return of an [[asset]] compensates the investor for the [[risk]] taken. 
 * Typically, a higher Sharpe ratio is better. But it has limitations.
 * Developed by [[William Sharpe]] in 1966
 
