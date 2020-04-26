@@ -1,4 +1,4 @@
 ## About
-* In [[economics]], a demand shock is a sudden event that increases or decreases demand for goods or services temporarily.
+* Sudden temporary increase or decrease in the demand for goods or services
 ## See also  
-* 
+* [[Covid-19]]
