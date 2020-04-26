@@ -6,7 +6,7 @@
 * After a series of financial panics led to the desire for central control of the monetary system in order to alleviate financial crises
 
 ## Balance sheet
-![](https://zh-prod-1cc738ca-7d3b-4a72-b792-20bd8d8fa069.storage.googleapis.com/s3fs-public/styles/inline_image_desktop/public/inline-images/fed%20balance%20sheet%204.2_0.jpg?itok=jI0Cx10u)
+![](https://thesoundingline.com/wp-content/uploads/2020/04/Balance-Sheet-of-the-Federal-Reserve-Total-Assets-1914-through-April-22nd-2020-1024x725.png)
 
 ## Covid-19 response
 ![](https://wolfstreet.com/wp-content/uploads/2020/04/US-Fed-Balance-sheet-2020-04-23-total-assets.png)
