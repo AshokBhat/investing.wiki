@@ -39,3 +39,6 @@ Source: https://www.gold.co.uk/gold-price/
 |Russell 2000|1,233.05|3.95|-26.10%|
 
 Source: https://www.troweprice.com/
+
+## Fed balance sheet
+![](https://wolfstreet.com/wp-content/uploads/2020/04/US-Fed-Balance-sheet-2020-04-23-total-assets.png)
