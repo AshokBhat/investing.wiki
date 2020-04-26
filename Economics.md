@@ -6,7 +6,6 @@
 * [[Keynesian economics]]
 * [[Austrian economics]]
 * [[Monetarism]]
-* [[Marxian economics]]
 * [[Behavioral economics]]
 
 ## See also  
