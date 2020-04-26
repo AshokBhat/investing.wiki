@@ -8,12 +8,7 @@
 * [[Market trend]]
 
 ## Charts
-* [[Candlestick chart|Candlestick]]
-* [[Renko chart|Renko]]
-* [[Kagi chart|Kagi]]
-* [[Line chart|Line]]
-* [[Open-high-low-close chart|Open-high-low-close]]
-* [[Point and figure chart|Point and figure]]
+* [[Candlestick chart]]
 
 ## Patterns
 ### [[Chart pattern|Chart]]
