@@ -7,18 +7,21 @@
 
 ### Gold
 #### Historical Performance
-|Period	|Change (£)|	Change (%)|
+|Period	|Change ($)|	Change (%)|
 |-|-|-|
-|30 Days|	41.41	|3.05%|
-|6 Months|	229.56	|19.63%|
-|1 Year	|410.58	|41.54%|
+|30 Days|	+109.50	|+6.87%|
+|1 year|	+426.60	|+33.42%|
+|5 Years	|+525.00|+44.57%|
+
+Source: https://www.kitco.com/charts/livegold.html
+
 #### Weekly update
 | Item | GBP|USD|
 |-|-|-|
-|Current Price	|£1,397.89	|$1,729.20|
-|Week High	|£1,430.68	|$1,769.10|
-|Week Low	|£1,340.81	|$1,662.80|
-|Week Change	|£+50.65 (3.76%)|$44.04 (2.62%)|
+|Current Price	|£1,362.50	|$1,701.72|
+|Week High	|£1,397.89	|$1,729.21|
+|Week Low	|£1,331.04	|$1,671.72|
+|Week Change	|£-35.39 (-2.53%)|$-27.49 (-1.59%)|
 
 Source: https://www.gold.co.uk/gold-price/
 
