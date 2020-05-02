@@ -1,6 +1,20 @@
 ## About
 * Gold and silver market for online investors
-* Funding: £12 million
 * Employees: Around 10-50
+* 2005-
+* Part of [[LBMA]]
+
+## Investors
+* [[World Gold Council]] - 11.4% stake
+* Augmentum Capital - 11.4% stake
+* Funding: £12 million
+
+### April 2020 stats
+* 80,000 active customers
+* From over 175 countries
+* ~ $2 billion in stored bullion
+* ~ 40 tonnes of gold 
+* ~ 900 tonnes of silver
+
 ## See also  
 * 
