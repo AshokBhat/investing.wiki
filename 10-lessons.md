@@ -1,0 +1,1 @@
+* Strong opinions weakly held, willing to change once new data is presented.
