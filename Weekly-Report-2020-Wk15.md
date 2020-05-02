@@ -43,4 +43,5 @@ Source: https://www.troweprice.com/
 
 ### Fed balance sheet
 * Total assets on the Fed’s balance sheet rose by only $83 billion during the week ending April 29, to $6.656 trillion
+
 ![](https://wolfstreet.com/wp-content/uploads/2020/04/US-Fed-Balance-sheet-2020-04-30-total-assets-2020.png)
