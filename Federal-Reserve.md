@@ -5,6 +5,7 @@
 * Created on December 23, 1913
 * After a series of financial panics led to the desire for central control of the monetary system in order to alleviate financial crises
 
+## Quantitative easing
 ### QE1 - Dec 2008 to Mar 2010
 * Nov 2008 - $600 billion in agency mortgage-backed securities (MBS) and agency debt
 * Mar 2009 - $750 billion in purchases of agency MBS and agency debt and $300 billion in purchases of Treasury securities
