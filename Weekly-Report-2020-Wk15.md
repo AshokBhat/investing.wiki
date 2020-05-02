@@ -1,9 +1,7 @@
 ### Major economic news
-* Oil went negative
-* US Labor - 4.4 million new jobless claims, bringing the five-week total to more than 26 million.
-
+* 
 ### Market 
-* Minor change due to negative oil and other negative news
+* Minor change
 
 ### Gold
 #### Historical Performance
@@ -28,20 +26,21 @@ Source: https://www.gold.co.uk/gold-price/
 ### Exchange rates
 | Currency | Rate| Previous week |
 |-|-|-|
-|GBP to INR | 94.37 | 95.70 |
-|GBP to USD | 1.24  | 1.25  |
-|USD to INR | 76.32 | 76.50 | 
+|GBP to INR | 94.80 | 94.37 |
+|GBP to USD | 1.25  | 1.25  |
+|USD to INR | 75.83 | 76.32 | 
 
 ### US stocks
 |Index|Friday's Close|Week’s Change|% Change YTD|
 |-|-|-|-|
-|DJIA|23,775.27|-467.22|-16.69%|
-|S&P 500|2,836.74|-37.82|-12.20%|
-|Nasdaq Composite|8,634.52|-15.62|-3.77%|
-|S&P MidCap 400|1,550.37|-11.06|-24.85%|
-|Russell 2000|1,233.05|3.95|-26.10%|
+|DJIA|23,723|-51|-16.87%|
+|S&P 500|2,830|-6|-12.38%|
+|Nasdaq Composite|8,604|-29|-4.10%|
+|S&P MidCap 400|1,586|+36.06|-23.10%|
+|Russell 2000|1,257|24|-24.64%|
 
 Source: https://www.troweprice.com/
 
 ### Fed balance sheet
-![](https://wolfstreet.com/wp-content/uploads/2020/04/US-Fed-Balance-sheet-2020-04-23-total-assets.png)
+* Total assets on the Fed’s balance sheet rose by only $83 billion during the week ending April 29, to $6.656 trillion
+![](https://wolfstreet.com/wp-content/uploads/2020/04/US-Fed-Balance-sheet-2020-04-30-total-assets-2020.png)
