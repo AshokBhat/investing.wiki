@@ -1,33 +1,26 @@
 ## About
 * USA Central bank
 
+## Balance sheet
+![](https://www.visualcapitalist.com/wp-content/uploads/2020/04/shareable-1000x600.jpg)
+![](https://wolfstreet.com/wp-content/uploads/2020/04/US-Fed-Balance-sheet-2020-04-23-total-assets.png)
+
+### Quantitative easing and tapering
+|QE|Timeframe|Type|Assets|
+|-|-|-|-|
+|QE1|Jan 09 to Aug 10 | MBS |$2.3 trillion|
+|QE2|Nov 10 to Jun 11 | MBS and Treasury |$2.9 trillion|
+|QE3|Sep 12 to Oct 14 | MBS and Treasury |$4.5 trillion|
+|Reduction|Oct 17 to ||$3.7 trillion|
+|QE4|Oct 19 to ||$6.7 trillion and counting|
+
+## Balance sheet
+* Historic balance sheet - https://thesoundingline.com/wp-content/uploads/2020/04/Balance-Sheet-of-the-Federal-Reserve-Total-Assets-1914-through-April-22nd-2020-1024x725.png
+
 ## History
 * Created on December 23, 1913
 * After a series of financial panics led to the desire for central control of the monetary system in order to alleviate financial crises
-
-## Quantitative easing
-### QE1 - Dec 2008 to Mar 2010
-* Nov 2008 - $600 billion in agency mortgage-backed securities (MBS) and agency debt
-* Mar 2009 - $750 billion in purchases of agency MBS and agency debt and $300 billion in purchases of Treasury securities
-
-### QE2 - Nov 2010 to Jun 2011
-* Nov 2010 - $600 billion of longer-dated treasuries, at a rate of $75 billion per month
-
-### QE3 - Sep 2012 to Dec 2013
-* Sep 2012 - $40 billion MBS per month until the labor market improves "substantially"
-* Dec 2012 - $40 billion MBS per month and $45 billion worth of longer-term Treasury securities
-* Dec 2013 - Announced tapering back at a rate of $ 10 billion 
-* Oct 2014 - Ended its QE3
-
-### QE infinity - Mar 2020 to 
-* Mar 2020 - ...
-
-## Balance sheet
-![](https://thesoundingline.com/wp-content/uploads/2020/04/Balance-Sheet-of-the-Federal-Reserve-Total-Assets-1914-through-April-22nd-2020-1024x725.png)
-
-## Covid-19 response
-![](https://wolfstreet.com/wp-content/uploads/2020/04/US-Fed-Balance-sheet-2020-04-23-total-assets.png)
-## Chair
+### Chair
 |Name | Duration|
 |-|-|
 |[[Paul Volcker]]   | 1979-1987|
