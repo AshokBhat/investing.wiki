@@ -1,6 +1,6 @@
 ![](https://miro.medium.com/max/551/1*V5WBQVk48wtTVmFzRhgN_A.png)
 ## About
-* Aims to plot the relationship between inflation and unemployment
+* Aims to plot the relationship between [[inflation]] and [[unemployment]]
 * First put forward by British Economist, AW Phillips.
 
 ### Validity
