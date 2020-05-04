@@ -2,4 +2,4 @@
 * [[Modern Monetary Theory]]
  
 ## See also  
-* [QE] 
+* [[QE]]
