@@ -1,4 +1,3 @@
-## About
 ## Mining production over time
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/World_Gold_Production_1900-2014.png/640px-World_Gold_Production_1900-2014.png)
 ## Top countries
