@@ -1,12 +1,11 @@
 ## About
-* Market capitalization
-* Market value of a publicly traded company's outstanding shares
-* Equal to the share price multiplied by the number of shares outstanding
+* Market capitalization: Market value of a publicly-traded company's outstanding shares
+* `Share price` x `Number of shares outstanding`
 
 ## Types
-* Large-cap : Companies with large market cap
-* Mid-cap: Companies with medium market cap
-* Small-cap: Companies with smaller market cap
+* Large-cap: Companies with a large market cap
+* Mid-cap: Companies with a medium market cap
+* Small-cap: Companies with a smaller market cap
 
 ## Indian market
 |Type|Market cap|
