@@ -1,12 +1,9 @@
+## About
 * USA Central bank (1913-)
 
 ### Assets over time
 ![](https://www.visualcapitalist.com/wp-content/uploads/2020/04/shareable-1000x600.jpg)
 ![](https://www.zerohedge.com/s3/files/inline-images/fed%20balance%20sheet%20expansion_0.jpg)
-
-### Assets during Covid-19
-![](https://wolfstreet.com/wp-content/uploads/2020/04/US-Fed-Balance-sheet-2020-04-23-total-assets.png)
-
 
 ### Quantitative easing and tapering
 |QE|Timeframe|Type|Assets|
@@ -16,6 +13,8 @@
 |QE3|Sep 12 to Oct 14 | MBS and Treasury |$4.5 trillion|
 |Reduction|Oct 17 to ||$3.7 trillion|
 |QE4|Oct 19 to ||$6.7 trillion and counting|
+
+![](https://wolfstreet.com/wp-content/uploads/2020/04/US-Fed-Balance-sheet-2020-04-23-total-assets.png)
 
 ## Balance sheet
 * Historic balance sheet - https://thesoundingline.com/wp-content/uploads/2020/04/Balance-Sheet-of-the-Federal-Reserve-Total-Assets-1914-through-April-22nd-2020-1024x725.png
