@@ -1,5 +1,6 @@
 ## About
-* Market capitalization: Market value of a publicly-traded company's outstanding shares
+* Market capitalization
+* Market value of a publicly-traded company's outstanding shares
 * `Share price` x `Number of shares outstanding`
 
 ## Types
