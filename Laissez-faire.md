@@ -1,0 +1,1 @@
+* An economic system in which transactions between private parties are absent of any form of government intervention such as regulation, privileges, imperialism, tariffs, and subsidies.
