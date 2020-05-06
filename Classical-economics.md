@@ -6,7 +6,7 @@
 ## Core beliefs
 * Markets work best when they are left alone
 * There is nothing but the smallest role for government
-* Laissez-faire approach
+* [[Laissez-faire]] approach
 ## See also  
 * [[Adam Smith]]
 * [[Keynesian Economics]]
