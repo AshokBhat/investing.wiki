@@ -7,3 +7,6 @@
 
 ### GDP Deflator of India
 ![](https://d3fy651gv2fhd3.cloudfront.net/charts/india-gdp-deflator.png?s=indiagdpdef&v=202002291002V20191105&d1=20110509&d2=20210509)
+
+## See also
+* [[CPI]]
