@@ -1,1 +1,2 @@
-A fallen angel, in the investing world, is a bond that was initially given an investment-grade rating but has since been reduced to junk bond status. The downgrade is caused by a deterioration in the financial condition of the issuer.
+* A [[bond]] that was initially given an [[investment-grade]] rating but has since been reduced to [[junk bond]] status. 
+* Downgrade is caused by a deterioration in the financial condition of the issuer.
