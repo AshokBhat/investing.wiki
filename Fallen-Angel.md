@@ -1,2 +1,2 @@
-* A [[bond]] that was initially given an [[investment-grade]] rating but has since been reduced to [[junk bond]] status. 
+* A [[junk bond]] that was initially given an [[investment-grade]] rating 
 * Downgrade is caused by a deterioration in the financial condition of the issuer.
