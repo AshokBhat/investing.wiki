@@ -6,4 +6,4 @@
 * Bonds judged by the rating agency as likely enough to meet payment obligations that banks are allowed to invest in them.
 
 ## See also  
-* [[Bond]] [[Bond credit rating]]
+* [[Bond]] | [[Bond credit rating]]
