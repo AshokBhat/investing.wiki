@@ -1,4 +1,4 @@
 ## About
-* TBD
+* Excess spending by Govts to stimulate economy
 ## See also  
-* 
+* [[Fiscal policy]]
