@@ -1,6 +1,6 @@
 ## About
-* Monetary policy is action that a country's [[central bank]] or government can take to influence 
-  * how much money is in the economy and 
-  * how much it costs to borrow
+* Action that a country's [[central bank]] or government can take to influence 
+  * Amount of money in the economy
+  * cost to borrow
 ## See also  
 * [[Fiscal policy]]

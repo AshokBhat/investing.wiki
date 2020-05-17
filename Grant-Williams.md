@@ -1,8 +1,9 @@
 ## About
-* Author of 'Things That Make You Go Hmmm...'
-* Co-Founder of Real Vision Group
+* Author of '[[Things That Make You Go Hmmm...|TTMYGH]]'
+* Co-Founder of [[Real Vision]]
 * Advisor to Vulpes Inv Mgt. & Matterhorn AM
-* Based in Singapore
+* Based in [[Singapore]]
 
 ## See also  
-* [[Raoul Pal]]
+* [[Raoul Pal]] 
+* [[Real Vision]]

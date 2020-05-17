@@ -1,5 +1,6 @@
 ## About
-* 
+* Serves as money
+
 ## World holdings (2011)
 |Type|	In tons	|% of Total|
 |-|-|-|
