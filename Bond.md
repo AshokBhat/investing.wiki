@@ -8,4 +8,4 @@
 * [[Bond credit rating]]
 
 ## See also  
-* 
+* [[Equity]] 

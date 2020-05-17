@@ -1,7 +1,7 @@
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/965c3a8cb29abdc3c7d4125022829e272270dd46)
 
-* A measure of price inflation/deflation with respect to a specific base year
-* GDP deflator of the base year itself is equal to 100
+* A measure of price [[inflation]]/[[deflation]] with respect to a specific base year
+* Base year GDP deflator is 100
 * Unlike CPI, not based on a fixed basket of goods and services
 * The "basket" for the GDP deflator is allowed to change from year to year with people's consumption and investment patterns.
 
@@ -10,3 +10,4 @@
 
 ## See also
 * [[CPI]]
+* [[WPI]]

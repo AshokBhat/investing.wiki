@@ -1,5 +1,5 @@
 ## About
-* Decrease in the rate of inflation
+* Decrease in the rate of [[inflation]]
 ## See also  
 * [[Inflation]]
 * [[Deflation]]
