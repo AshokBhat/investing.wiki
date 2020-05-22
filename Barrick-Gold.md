@@ -1,5 +1,5 @@
 ## About
-* Second-largest gold mining company in the world
+* Second-largest [[gold mining]] company in the world
 * Headquarters in Toronto, Ontario, Canada
 * Mining operations in Argentina, Canada, Chile, Côte d'Ivoire, Democratic Republic of the Congo, Dominican Republic, Mali, Papua New Guinea, Saudi Arabia, Tanzania, the United States, and Zambia.
 
