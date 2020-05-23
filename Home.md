@@ -18,7 +18,6 @@ Books
 * [[The Black Swan]] (2007–2010)
 * [[Antifragile]] (2012)
 * [[Skin in the Game]] (2018)
-* [[Thinking Fast and Slow]] (2011)
 
 ## Investing
 * [[Stock]] | [[Bond]] | [[Gold]] | [[Mutual fund]]
