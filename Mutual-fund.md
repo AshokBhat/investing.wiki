@@ -7,4 +7,4 @@
 * Equity fund
 
 ## See also  
-* 
+* [[Vanguard]]
