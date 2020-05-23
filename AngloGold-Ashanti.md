@@ -5,4 +5,4 @@
 * In 2019, AngloGold Ashanti produced some 3.3 million ounces of gold.
 ## See also  
 * [[Gold Mining]]
-*[[Gold]]
+* [[Gold]]
