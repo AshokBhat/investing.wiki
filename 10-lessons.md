@@ -6,6 +6,6 @@
 
 # Interesting people
 * Peter Brandt 
-* Raoul Pal
+* [[Raoul Pal]]
 * Grant Williams
 * Ray Dalio
