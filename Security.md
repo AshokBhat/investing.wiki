@@ -4,7 +4,7 @@
 ## Types
 * Debt securities (e.g., banknotes, [[bond]]s and debentures)
 * Equity securities (e.g., common [[stock]]s)
-* Eerivatives (e.g., forwards, futures, [[options]], and [[swaps]]).
+* Derivatives (e.g., forwards, futures, [[options]], and [[swaps]]).
 
 ## See also  
-* 
+* [[Mutual fund]]
