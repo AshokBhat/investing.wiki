@@ -7,5 +7,5 @@
 # Interesting people
 * Peter Brandt 
 * [[Raoul Pal]]
-* Grant Williams
+* [[Grant Williams]]
 * Ray Dalio
