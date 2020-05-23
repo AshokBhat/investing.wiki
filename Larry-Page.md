@@ -1,4 +1,5 @@
 ## About
-* TBD
+* Founder of [[Google]]
+* Amercian Billionaire
 ## See also  
-* 
+* [[Sergey Brin]]
