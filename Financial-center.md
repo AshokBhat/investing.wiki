@@ -1,7 +1,7 @@
 ## About
-* International Financial Centres - New York City, London, and Tokyo
-* Regional Financial Centres - Frankfurt, Madrid, Chicago, and Sydney
-* Offshore Financial Centres - Cayman Islands, Dublin, and Singapore
+* International  - New York City, [[London]], and [[Tokyo]]
+* Regional - Frankfurt, Madrid, Chicago, and Sydney
+* Offshore - [[Cayman Islands]], Dublin, and [[Singapore]]
 
 ### Features
 * Full–service financial centres 
