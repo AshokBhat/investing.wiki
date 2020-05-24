@@ -5,7 +5,8 @@
 #### Europe
 * Lagarde - "ECB to continue QE undeterred"
 * BOE’s Bailey Signals U-turn On Negative Rates - Officials are actively considering all options to prop up the economy.
-
+#### India
+* The RBI cut the repo rate by 0.4% - Repo rate at 4% and reserve repo rate at 3.35%.
 ### Gold
 #### Historical Performance
 |Period	|Change ($)|	Change (%)|
