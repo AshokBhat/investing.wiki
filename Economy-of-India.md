@@ -1,5 +1,4 @@
 ## About
-* #1 economy of the world.
 * #7 of the Fortune 500 companies are Indian
 
 ## Metrics
