@@ -42,7 +42,7 @@ Source: https://www.gold.co.uk/gold-price/
 Source: https://www.troweprice.com/
 
 ### Fed balance sheet
-* The Federal Reserve’s balance sheet increased to $7.09 trillion for the week ending in May 20, up from $6.98 trillion in the previous week, the central bank said Thursday.
+* The Federal Reserve’s balance sheet crossed $7 trillion.
 
 |Date|Assets|
 |-|-|
