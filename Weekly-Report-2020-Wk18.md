@@ -4,7 +4,7 @@
 * US Fed: "There is no limit to what we can do"
 #### Europe
 * Lagarde - "ECB to continue QE undeterred"
-* BOE’s Bailey Signals U-turn On Negative Rates  - The governor of the Bank of England, Andrew Bailey, has paved the way for negative interest rates, saying officials are actively considering all options to prop up the economy.
+* BOE’s Bailey Signals U-turn On Negative Rates - Officials are actively considering all options to prop up the economy.
 
 ### Gold
 #### Historical Performance
