@@ -1,10 +1,10 @@
 ### Major news
 #### USA 
-* VACCINE HOPES PROPEL STOCKS TO TWO-MONTH HIGHS
-* POWELL: “NO LIMIT TO WHAT WE CAN DO”
+* Vaccine hopes propel stocks
+* US Fed: "There is no limit to what we can do"
 #### Europe
-* LAGARDE SAYS ECB TO CONTINUE QE UNDETERRED
-* BOE’S BAILEY SIGNALS U-TURN ON NEGATIVE RATES - Under active review
+* Lagarde - "ECB to continue QE undeterred"
+* BOE’s Bailey Signals U-turn On Negative Rates  - The governor of the Bank of England, Andrew Bailey, has paved the way for negative interest rates, saying officials are actively considering all options to prop up the economy.
 
 ### Gold
 #### Historical Performance
