@@ -2,4 +2,4 @@
 * Japanese Yen
 
 ## See also  
-* [[USD]] | [[GBP]] | [[JPY]] | [[Euro]] | [[INR]]
+* [[USD]] | [[GBP]] | [[JPY]] | [[Euro]] | [[INR]] | [[RMB]]
