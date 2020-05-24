@@ -1,6 +1,6 @@
 ## About
 * Largest economy in Europe
-* 29 of the Fortune 500 companies are American companies
+* 29 of the Fortune 500 companies are German companies
 
 ## Metrics
 |Metric|Value|Comments|
