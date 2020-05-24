@@ -9,8 +9,8 @@
 |GDP growth              | 6.1%                    | 2.3% |4.2% |1.4%	|
 |GDP-per-capita (nominal)| $10,099 (65th)          |$65,112 (7th)|  $2,338 (139th)|$41,030 (21st)|
 |GDP-per-capita (PPP)    | $19,504 (69th)          |(10th) |  $9,027 (118th)|$46,827 (27th)|
-|Exports                 | $697.2 billion          |$1.66 trillion  |$330 billion | $795 billion |
-|Imports                 | $670.97 billion         |$2.54 trillion  |$514 billion | $876 billion|
+|Exports                 | $2.5 trillion          |$1.66 trillion  |$330 billion | $795 billion |
+|Imports                 | $2.08 trillion         |$2.54 trillion  |$514 billion | $876 billion|
 
 ## See also  
 * Economies: [[UK|Economy of the UK]] | [[USA|Economy of the USA]] | [[India|Economy of India]] | [[Japan|Economy of Japan]] | [[China|Economy of China]] | [[Germany|Economy of Germany]]
