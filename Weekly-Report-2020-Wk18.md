@@ -1,7 +1,10 @@
-### Major economic news
-* 
-### Market 
-* Minor change
+### Major news
+USA 
+* VACCINE HOPES PROPEL STOCKS TO TWO-MONTH HIGHS
+* POWELL: “NO LIMIT TO WHAT WE CAN DO”
+Europe
+* LAGARDE SAYS ECB TO CONTINUE QE UNDETERRED
+* BOE’S BAILEY SIGNALS U-TURN ON NEGATIVE RATES - Under active review
 
 ### Gold
 #### Historical Performance
