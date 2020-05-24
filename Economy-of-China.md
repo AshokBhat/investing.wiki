@@ -10,8 +10,8 @@
 |GDP growth              | 6.1%                    | 2019|
 |GDP-per-capita (nominal)| $10,099 (65th)          | 2019|
 |GDP-per-capita (PPP)    | $19,504 (69th)          | 2019|
-|Exports                 | $697.2 billion          | 2017 (est)|
-|Imports                 | $670.97 billion         | 2017 (est)|
+|Exports                 | $2.5 trillion          | 2019|
+|Imports                 | $2.08 trillion         | 2019|
 
 ## See also  
 * [[RMB]] | [[Bank of China]]
