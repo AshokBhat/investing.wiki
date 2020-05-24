@@ -14,6 +14,6 @@
 |Imports                 | $670.97 billion         | 2017 (est)|
 
 ## See also  
-* [[JPY]] | [[BoJ|Bank of Japan]]
+* [[RMB]] | [[Bank of China]]
 * Economies: [[UK|Economy of the UK]] | [[USA|Economy of the USA]] | [[India|Economy of India]] | [[Japan|Economy of Japan]] | [[China|Economy of China]] | [[Germany|Economy of Germany]]
 
