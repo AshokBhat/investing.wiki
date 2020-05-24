@@ -1,6 +1,6 @@
 ## About
 * Among the top 10 economies of the world.
-* 26 of the largest 500 companies are headquartered in the UK.
+* 18 of the Fortune 500 companies are in the UK.
 
 ### Key sectors
 * 80% of GDP is services
