@@ -1,6 +1,6 @@
 ## About
 * #1 economy of the world.
-* 121 of the Fortune 500 companies are American companies
+* #7 of the Fortune 500 companies are Indian
 
 ## Metrics
 |Metric|Value|Comments|
@@ -9,10 +9,10 @@
 |GDP(nominal)| $3.202 trillion  (5th)| 2019|
 |GDP(PPP)| $11.321 trillion  (3rd) | 2020|
 |GDP growth|4.2% |2019|
-|GDP-per-capita (nominal)|  $2,338 | 2019|
-|GDP-per-capita (PPP)|   $9,027 | 2020 est|
+|GDP-per-capita (nominal)|  $2,338 (Rank 139)| 2019|
+|GDP-per-capita (PPP)|   $9,027 (Rank 118)| 2020 est|
 |Exports|$330 billion | 2019|
 |Imports|$514 billion | 2019|
 
 ## See also  
-* [[USD]] | [[Federal reserve]]
+* [[INR]] | [[RBI]]
