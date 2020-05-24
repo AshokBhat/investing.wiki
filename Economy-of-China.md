@@ -1,5 +1,5 @@
 ## About
-* 52 of the Fortune 500 companies are Japanese companies
+* 119 of the Fortune 500 companies are Chinese companies
 
 ## Metrics
 |Metric|Value|Comments|
