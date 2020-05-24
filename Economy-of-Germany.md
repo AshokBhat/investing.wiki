@@ -15,4 +15,4 @@
 |Imports                 | $1.434 trillion         | 2017 (est)|
 
 ## See also  
-* [[USD]] | [[Federal reserve]]
+* [[Euro]] | [[ECB]]
