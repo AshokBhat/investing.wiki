@@ -14,4 +14,4 @@ The theory was developed by [[Nassim Taleb]] to explain:
 * The psychological biases that blind people, both individually and collectively, to uncertainty and to a rare event's massive role in historical affairs.
 
 ## See also  
-* 
+* [[The-Black-Swan]]
