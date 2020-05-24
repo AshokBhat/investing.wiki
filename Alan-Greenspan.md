@@ -5,5 +5,5 @@
 
 ## See also  
 * [[Greenspan put]]
-* [[Paul Volcker]] | [[Alan Greenspan]] | [[Ben Bernanke]] | [[Janet Yellen]] | [[Jerome Powell]]
+* [[Paul Volcker]] | [[Ben Bernanke]] | [[Janet Yellen]] | [[Jerome Powell]]
 
