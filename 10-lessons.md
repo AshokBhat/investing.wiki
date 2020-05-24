@@ -10,5 +10,5 @@
 * [[Grant Williams]]
 * [[Ray Dalio]]
 * [[Howard Marks]]
-* [[Jack Bhogle]]
-* [[Nassem Taleb]]
+* [[Jack Bogle]]
+* [[Nassem Nicholas Taleb]]
