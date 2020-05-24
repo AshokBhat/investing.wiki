@@ -11,4 +11,4 @@
 * [[Ray Dalio]]
 * [[Howard Marks]]
 * [[Jack Bogle]]
-* [[Nassem Nicholas Taleb]]
+* [[Nassim Taleb]]
