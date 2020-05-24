@@ -5,7 +5,10 @@
 * Change to any existing system is nearly impossible without a crisis
 
 # Interesting people
-* Peter Brandt 
+* [[Peter Brandt]]
 * [[Raoul Pal]]
 * [[Grant Williams]]
-* Ray Dalio
+* [[Ray Dalio]]
+* [[Howard Marks]]
+* [[Jack Bhogle]]
+* [[Nassem Taleb]]
