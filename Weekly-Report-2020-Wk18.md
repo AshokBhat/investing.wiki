@@ -33,15 +33,30 @@ Source: https://www.gold.co.uk/gold-price/
 ### US stocks
 |Index|Friday's Close|Week’s Change|% Change YTD|
 |-|-|-|-|
-|DJIA|23,723|-51|-16.87%|
-|S&P 500|2,830|-6|-12.38%|
-|Nasdaq Composite|8,604|-29|-4.10%|
-|S&P MidCap 400|1,586|+36.06|-23.10%|
-|Russell 2000|1,257|24|-24.64%|
+|DJIA|24,465.16|+779.74|-14.27%|
+|S&P 500|2,955.45|+91.75|-8.52%|
+|Nasdaq Composite|9,324.59|310.03|3.92%|
+|S&P MidCap 400|1,693.16|+114.90|-17.93%|
+|Russell 2000|1,352.38|95.39|-18.94%|
 
 Source: https://www.troweprice.com/
 
 ### Fed balance sheet
-* Total assets on the Fed’s balance sheet rose by only $83 billion during the week ending April 29, to $6.656 trillion
+* The Federal Reserve’s balance sheet increased to $7.09 trillion for the week ending in May 20, up from $6.98 trillion in the previous week, the central bank said Thursday.
 
-![](https://wolfstreet.com/wp-content/uploads/2020/04/US-Fed-Balance-sheet-2020-04-30-total-assets-2020.png)
+|Date|Assets|
+|-|-|
+|26-Feb-2020|	4,158,637|
+|4-Mar-2020|	4,241,507|
+|11-Mar-2020|	4,311,911|
+|18-Mar-2020|	4,668,212|
+|25-Mar-2020|	5,254,278|
+|1-Apr-2020|	5,811,607|
+|8-Apr-2020|	6,083,141|
+|15-Apr-2020|	6,367,887|
+|22-Apr-2020|	6,573,136|
+|29-Apr-2020|	6,655,929|
+|6-May-2020|	6,721,420|
+|13-May-2020|	6,934,227|
+|20-May-2020|	7,037,258|
+
