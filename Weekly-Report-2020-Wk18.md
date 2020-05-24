@@ -7,28 +7,28 @@
 #### Historical Performance
 |Period	|Change ($)|	Change (%)|
 |-|-|-|
-|30 Days|	+109.50	|+6.87%|
-|1 year|	+426.60	|+33.42%|
-|5 Years	|+525.00|+44.57%|
+|30 Days|	+18.60	|+6.87%|
+|1 year|	+459.90	|+36.13%|
+|5 Years	|+526.80|+43.69%|
 
 Source: https://www.kitco.com/charts/livegold.html
 
 #### Weekly update
 | Item | GBP|USD|
 |-|-|-|
-|Current Price	|£1,362.50	|$1,701.72|
-|Week High	|£1,397.89	|$1,729.21|
-|Week Low	|£1,331.04	|$1,671.72|
-|Week Change	|£-35.39 (-2.53%)|$-27.49 (-1.59%)|
+|Current Price	|£1,427.26	|$1,736.63|
+|Week High	|£1,459.42	|$1,765.55|
+|Week Low	|£1,404.18	|$1,717.83|
+|Week Change	|£-13.46 (-0.93%)|$-6.92 (-0.40%)|
 
 Source: https://www.gold.co.uk/gold-price/
 
 ### Exchange rates
 | Currency | Rate| Previous week |
 |-|-|-|
-|GBP to INR | 94.80 | 94.37 |
-|GBP to USD | 1.25  | 1.25  |
-|USD to INR | 75.83 | 76.32 | 
+|GBP to INR | 92.45 | |
+|GBP to USD | 1.22  | |
+|USD to INR | 75.98 | | 
 
 ### US stocks
 |Index|Friday's Close|Week’s Change|% Change YTD|
