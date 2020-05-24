@@ -3,6 +3,7 @@
 * [[Freeport Mcmoran]]
 * [[Barrick Gold]]
 * [[Kinross Gold]]
+* [[AngloGold Ashanti]]
 ## Top companies
 ![](https://www.mining.com/wp-content/uploads/2019/06/top-10-gold-mining-companies-.jpg)
 ## Mining production over time
