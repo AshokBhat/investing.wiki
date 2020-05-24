@@ -1,4 +1,4 @@
 ## About
-* TBD
+* American [[Hedge Fund]]
 ## See also  
-* 
+* [[Ray Dalio]]
