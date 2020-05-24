@@ -15,3 +15,4 @@
 
 ## See also  
 * [[Gold mining]]
+* [[Gold]]
