@@ -4,7 +4,7 @@
 * Published on 2007
 
 ## Key ideas
-* TBD
+*  The book focuses on the extreme impact of rare and unpredictable outlier events — and the human tendency to find simplistic explanations for these events, retrospectively.
 
 ## See also  
 * [[Fooled by Randomness]] | [[The Black Swan]] | [[Antifragile]] | [[Skin in the Game]] 
