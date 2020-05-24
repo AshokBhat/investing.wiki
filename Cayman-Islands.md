@@ -1,4 +1,4 @@
 ## About
-* TBD
+* Offshore finanicial centre / Tax have
 ## See also  
-* 
+* [[Financial center]]
