@@ -16,3 +16,4 @@
 ## See also  
 * [[Gold mining]]
 * [[Gold]]
+* [[AngloGold Ashanti]]
