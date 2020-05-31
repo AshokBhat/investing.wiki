@@ -1,5 +1,6 @@
 ## About
 * Founder of [[Google]]
-* Amercian Billionaire
+* American Billionaire
+* Worth 64.4 billion USD as of 2020
 ## See also  
 * [[Sergey Brin]]
