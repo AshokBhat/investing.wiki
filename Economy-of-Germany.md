@@ -16,5 +16,5 @@
 
 ## See also  
 * [[Euro]] | [[ECB]]
-* Economies: [[UK|Economy of the UK]] | [[USA|Economy of the USA]] | [[India|Economy of India]] | [[Japan|Economy of Japan]] | [[China|Economy of China]] | [[Germany|Economy of Germany]]
+* Economies: [[World|World Economy]] | [[UK|Economy of the UK]] | [[USA|Economy of the USA]] | [[India|Economy of India]] | [[Japan|Economy of Japan]] | [[China|Economy of China]] | [[Germany|Economy of Germany]]
 
