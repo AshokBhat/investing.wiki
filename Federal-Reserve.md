@@ -32,4 +32,4 @@
 |[[Jerome Powell]]  | 2018-|
 
 ## See also  
-* * [[Bank of England]] | [[Bank of Japan]] | [[Bank of Russia]] | [[ECB]]
+*  [[Bank of England]] | [[Bank of Japan]] | [[Bank of Russia]] | [[ECB]]
