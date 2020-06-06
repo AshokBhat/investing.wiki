@@ -6,4 +6,4 @@
 ## See also  
 * [[Gold Mining]]
 * [[Gold]]
-* [[Barrick Gold]]
+* [[Barrick Gold]] | [[AngloGold Ashanti]] | [[Kinross Gold]]
