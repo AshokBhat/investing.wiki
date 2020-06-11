@@ -47,6 +47,13 @@ Source: https://www.gold.co.uk/gold-price/
 
 Source: https://www.troweprice.com/
 
+#### Momentum stocks
+|Index|Friday's Close|Week’s Change|% Change YTD|
+|-|-|-|-|
+|Tesla|?|||
+|Hertz|?|||
+
+
 ### Fed balance sheet
 * The Federal Reserve’s balance sheet crossed $7 trillion.
 
