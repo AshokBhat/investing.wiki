@@ -6,6 +6,12 @@
 * High asset prices will not stop Fed actions
 * Will not voluntarily pop any bubble
 * Best summarized by John Authers - `Powell's Ready to Play the Fresh Prince of Bubbles`
+#### Market is up, up and away
+* Robinhood frenzy continues - Hertz, FANGDD, ...
+* Reuters - "A casino or stock market? Retail buying frenzy goes wild"
+* WSJ - Day Traders Buy Until It Hertz
+* 
+
 #### Europe
 #### India
 * 
