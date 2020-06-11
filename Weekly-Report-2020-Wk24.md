@@ -10,8 +10,6 @@
 * Robinhood frenzy continues - Hertz, FANGDD, ...
 * Reuters - "A casino or stock market? Retail buying frenzy goes wild"
 * WSJ - Day Traders Buy Until It Hertz
-* 
-
 #### Europe
 #### India
 * 
