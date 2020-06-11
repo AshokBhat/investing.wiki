@@ -1,7 +1,6 @@
 ### Major news
 #### USA 
-* Vaccine hopes propel stocks
-* US Fed: "There is no limit to what we can do"
+* Fed sees near-zero interest rates through 2022, warns of a long road to recovery
 #### Europe
 * Lagarde - "ECB to continue QE undeterred"
 * BOE’s Bailey Signals U-turn On Negative Rates - Officials are actively considering all options to prop up the economy.
