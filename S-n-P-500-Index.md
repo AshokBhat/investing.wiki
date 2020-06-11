@@ -10,5 +10,5 @@
 * Market cap - $28.1 trillion (Dec 2019)
 
 ## See also
-* [[Dow Jones]] | [[NASDAQ composite]] | [[S&P 500 Index|S n P 500 Index]]
+* Indices : [[NASDAQ]] | [[Dow Jones]] | [[S&P 500|S-n-P 500 Index]] | [[FTSE]] | [[BSE Sensex]] | [[NIFTY 50]]
 
