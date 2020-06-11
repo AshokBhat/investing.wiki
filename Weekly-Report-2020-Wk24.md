@@ -1,11 +1,14 @@
 ### Major news
 #### USA 
-* Fed sees near-zero interest rates through 2022, warns of a long road to recovery
+#### Fed meeting update
+* Near-zero interest rates through 2022
+* Warns of a long road to recovery
+* High asset prices will not stop Fed actions
+* Will not voluntarily pop any bubble
+* Best summarized by John Authers - `Powell's Ready to Play the Fresh Prince of Bubbles`
 #### Europe
-* Lagarde - "ECB to continue QE undeterred"
-* BOE’s Bailey Signals U-turn On Negative Rates - Officials are actively considering all options to prop up the economy.
 #### India
-* The RBI cut the repo rate by 0.4% - Repo rate at 4% and reserve repo rate at 3.35%.
+* 
 ### Gold
 #### Historical Performance
 |Period	|Change ($)|	Change (%)|
@@ -29,9 +32,9 @@ Source: https://www.gold.co.uk/gold-price/
 ### Exchange rates
 | Currency | Rate| Previous week |
 |-|-|-|
-|GBP to INR | 92.45 | |
-|GBP to USD | 1.22  | |
-|USD to INR | 75.98 | | 
+|GBP to INR | 96 | |
+|GBP to USD | 1.27  | |
+|USD to INR | 75.77 | | 
 
 ### US stocks
 |Index|Friday's Close|Week’s Change|% Change YTD|
@@ -49,19 +52,16 @@ Source: https://www.troweprice.com/
 
 |Date|Assets|
 |-|-|
-|26-Feb-2020|	4,158,637|
 |4-Mar-2020|	4,241,507|
-|11-Mar-2020|	4,311,911|
-|18-Mar-2020|	4,668,212|
-|25-Mar-2020|	5,254,278|
-|1-Apr-2020|	5,811,607|
-|8-Apr-2020|	6,083,141|
-|15-Apr-2020|	6,367,887|
-|22-Apr-2020|	6,573,136|
-|29-Apr-2020|	6,655,929|
-|6-May-2020|	6,721,420|
+|1-Apr-2020 |	5,811,607|
+|6-May-2020 |	6,721,420|
 |13-May-2020|	6,934,227|
 |20-May-2020|	7,037,258|
+|27-May-2020|	7,097,316|
+|3-Jun-2020 |	7,165,217|
 
 Source: https://www.federalreserve.gov/monetarypolicy/bst_recenttrends.htm
 
+## Interesting charts
+### Gold standard and inequality
+![](https://www.zerohedge.com/s3/files/inline-images/gold%20standard%20inequality%202.jpg)
