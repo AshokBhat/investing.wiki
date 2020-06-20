@@ -34,7 +34,7 @@ Fundamental analysis
 
 Famous investors
 * [[Warren Buffett]] | [[Charlie Munger]] | [[Benjamin Graham]] | [[Peter Lynch]] 
-* [[Jack Bogle]] 
+* [[Jack Bogle]] | [[Ray Dalio]]
 
 Papers
 * [[WSJ|The Wall Street Journal]] | [[FT|Financial Times]] | [[The Economist]]
