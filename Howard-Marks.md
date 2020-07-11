@@ -1,7 +1,7 @@
 ## About
 * Howard Marks (1946-) (Age: 74 in 2020)
 * American Billionaire 
-* Worth 2 billiondollars
+* Worth 2 billion dollars
 * Founder of [[Oaktree Capital Management]]
 
 ## Books
