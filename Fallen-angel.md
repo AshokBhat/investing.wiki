@@ -4,4 +4,4 @@
 
 ## See also
 * [[Junk Bond]]
-* [[Investment grade]] [[Bond]]
+* [[Investment grade]] bond
