@@ -5,5 +5,6 @@
 
 ## Quotes
 * “The best investment ideas are those with which everyone agrees… later.”
+
 ## See also  
 * 

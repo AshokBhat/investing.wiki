@@ -1,6 +1,6 @@
 ## About
 * Market for short-term financial instruments (<12 months of duration)
-* Contrasts with the [[capital market]] for longer-term funding, which is supplied by bonds and equity.
+* Contrasts with the [[capital market]] for longer-term funding, which is supplied by [[bond]]s and [[equity]].
 * Provides [[liquidity]] for the global financial system
 
 ## Instruments

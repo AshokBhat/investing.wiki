@@ -6,5 +6,6 @@
 |-|-|-|
 |Narrow | Low | Low |
 |Wild swings| High| High|
+
 ## See also  
 * [[Risk]]
