@@ -1,11 +1,17 @@
 ## About
 * Analysis methodology for forecasting the direction of prices through the study of past market data, primarily price and volume
+
+### Assumptions
+* The Market Discounts Everything 
+* Price moves in trends
+* History Tends To Repeat Itself 
+
 ### Concepts
 * [[Breakout (technical analysis)|Breakout]]
 * [[Dead cat bounce]]
 * [[Dow theory]]
 * [[Elliott wave principle]]
-* [[Market trend]]
+* [[Market trend|Trend]]
 
 ## Charts
 * [[Candlestick chart]]
