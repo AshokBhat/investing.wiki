@@ -4,7 +4,8 @@
 ## Price in India (Jul 23)
 * Price of gold in India is around 20% more than in international markets.
 * This is due to the effective duty on Gold of 18.45% 
-* SGB price is based on 999 purity gold price published by https://www.ibja.co/  (India Bullion and Jewellers Association Ltd. (IBJA))
+* SGB price is based on 999 purity gold price published by [IBJA](https://www.ibja.co/) - India Bullion and Jewellers Association Ltd.
+
 
 
 ## World Holdings (2011)
