@@ -13,5 +13,8 @@
 ### Retail discount
 * 50 per gram
 
+## Past issues
+* [[SGB details]]
+
 ## See also
 * [[Gold]]
