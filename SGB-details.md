@@ -1,6 +1,6 @@
 Series   Name | Face Value | NSE Code | BSE Code | Coupon Rate | Redemption Date | Int Amt. in 6 Month | Interest pay date
 -- | -- | -- | -- | -- | -- | -- | --
-2023-24, Series I |5926|SGBJUN31I| | 2.5 |27/06/2031  |27 June & 27 Dec | 
+2023-24, Series I |5926|SGBJUN31I| | 2.5 |27/06/2031  | | 27 June & 27 Dec
 2022-23, Series IV | 5611 | SGBMAR31IV | SGBMAR31 | 2.5 | 14/03/2031 | 70.14 | 14 Mar & 14 Sep
 2022-23, Series III | 5409 | SGBDE30III | SGBDEC30 | 2.5 | 27/12/2030 | 67.62 | 27 Dec & 27 Jun
 2022-23, Series II | 5197 | SGBAUG30 | SGBAUG30 | 2.5 | 30/08/2030 | 64.97 | 30 Aug & 30 Feb
